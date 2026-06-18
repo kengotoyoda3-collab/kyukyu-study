@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>救急科学習ツール</title>
+  <style>
+    :root{
+      --bg:#f5f7f8; --card:#ffffff; --text:#172026; --muted:#667085;
+      --main:#0f766e; --main2:#0d9488; --border:#d8dee4; --danger:#dc2626; --ok:#16a34a;
+      --shadow:0 10px 28px rgba(16,24,40,.10); --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    header{background:linear-gradient(135deg,var(--main),var(--main2));color:white;padding:22px 16px 18px;position:sticky;top:0;z-index:10;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+    header h1{font-size:22px;margin:0 0 4px;font-weight:800;letter-spacing:.02em}
+    header p{margin:0;font-size:13px;opacity:.95}
+    main{max-width:760px;margin:0 auto;padding:14px 14px 36px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin:12px 0}
+    .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    button,select{font:inherit}
+    button{border:0;border-radius:14px;padding:13px 14px;font-weight:700;cursor:pointer;background:#e6f4f1;color:#0f766e;transition:.12s transform,.12s opacity}
+    button:active{transform:scale(.98)}
+    button.primary{background:var(--main);color:white;width:100%}
+    button.secondary{background:#eef2f6;color:#344054}
+    button.danger{background:#fee2e2;color:#991b1b}
+    button.small{padding:8px 10px;border-radius:10px;font-size:13px}
+    .modeBtn{flex:1 1 210px;min-height:72px;text-align:left;background:white;border:1px solid var(--border);color:var(--text)}
+    .modeBtn b{display:block;font-size:17px;color:var(--main)}
+    .muted{color:var(--muted);font-size:13px}
+    .pill{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--border);border-radius:999px;padding:4px 9px;font-size:12px;background:#fafafa;color:#475467;margin:2px}
+    .qNo{font-weight:800;color:var(--main);font-size:14px;margin-bottom:6px}
+    .question{font-size:20px;font-weight:800;line-height:1.55;margin:8px 0 14px;white-space:pre-wrap}
+    .choice{display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid var(--border);border-radius:14px;background:#fff;margin:9px 0;cursor:pointer;font-weight:650}
+    .choice input{margin-top:5px;transform:scale(1.25)}
+    .choice.selected{border-color:var(--main2);background:#ecfdf5}
+    .choice.correct{border-color:var(--ok);background:#dcfce7}
+    .choice.wrong{border-color:var(--danger);background:#fee2e2}
+    .result{padding:14px;border-radius:14px;margin-top:12px;font-weight:800;display:none}
+    .result.ok{display:block;background:#dcfce7;color:#166534}
+    .result.ng{display:block;background:#fee2e2;color:#991b1b}
+    .source{margin-top:10px;padding:12px;border-radius:12px;background:#f8fafc;border:1px dashed #cbd5e1;color:#334155;font-size:14px;display:none}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .stat{background:#f8fafc;border:1px solid var(--border);border-radius:12px;padding:10px;text-align:center}
+    .stat b{display:block;font-size:20px;color:var(--main)}
+    select{width:100%;padding:12px;border:1px solid var(--border);border-radius:12px;background:white;color:var(--text)}
+    .hidden{display:none!important}
+    .progressbar{height:10px;background:#e5e7eb;border-radius:999px;overflow:hidden;margin:8px 0 4px}
+    .progressbar span{display:block;height:100%;background:var(--main);width:0%}
+    footer{font-size:12px;color:var(--muted);text-align:center;padding:20px 0}
+    @media (max-width:520px){header h1{font-size:20px}.question{font-size:18px}.stats{grid-template-columns:1fr 1fr 1fr}.card{padding:14px}}
+  </style>
+</head>
+<body>
+<header>
+  <h1>救急科学習ツール</h1>
+  <p>練習・50問実力確認・間違い復習</p>
+</header>
+<main>
+  <section id="home" class="card">
+    <div class="row">
+      <button class="modeBtn" onclick="startPractice()"><b>練習モード</b><span class="muted">ランダムに何問でもループ</span></button>
+      <button class="modeBtn" onclick="startExam()"><b>50問モード</b><span class="muted">実力確認用。50問で終了</span></button>
+      <button class="modeBtn" onclick="startMistakes()"><b>間違い復習</b><span class="muted">過去に間違えた問題から出題</span></button>
+    </div>
+    <div style="height:10px"></div>
+    <label class="muted">分野フィルター</label>
+    <select id="categorySelect" onchange="renderHomeStats()"><option value="all">全分野</option></select>
+    <div class="stats" style="margin-top:12px">
+      <div class="stat"><span class="muted">総問題</span><b id="totalCount">0</b></div>
+      <div class="stat"><span class="muted">正解</span><b id="correctCount">0</b></div>
+      <div class="stat"><span class="muted">間違い</span><b id="wrongCount">0</b></div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button class="secondary small" onclick="resetToday()">履歴リセット</button>
+      <button class="secondary small" onclick="location.reload()">再読込</button>
+    </div>
+  </section>
+
+  <section id="quiz" class="card hidden">
+    <div class="row" style="justify-content:space-between">
+      <div class="qNo" id="qMeta"></div>
+      <button class="secondary small" onclick="goHome()">終了</button>
+    </div>
+    <div class="progressbar"><span id="progress"></span></div>
+    <div class="muted" id="modeInfo"></div>
+    <div id="badges" style="margin-top:8px"></div>
+    <div class="question" id="questionText"></div>
+    <form id="choicesBox"></form>
+    <button id="answerBtn" class="primary" onclick="checkAnswer()">回答する</button>
+    <div id="resultBox" class="result"></div>
+    <div id="sourceBox" class="source"></div>
+    <div class="row" style="margin-top:12px">
+      <button id="nextBtn" class="primary hidden" onclick="nextQuestion()">次の問題</button>
+      <button id="bookmarkBtn" class="secondary hidden" onclick="toggleBookmark()">⭐ 後で復習</button>
+    </div>
+  </section>
+
+  <section id="summary" class="card hidden">
+    <h2 style="margin-top:0">50問モード結果</h2>
+    <div class="stats">
+      <div class="stat"><span class="muted">出題数</span><b id="sumTotal">50</b></div>
+      <div class="stat"><span class="muted">正解</span><b id="sumCorrect">0</b></div>
+      <div class="stat"><span class="muted">正答率</span><b id="sumRate">0%</b></div>
+    </div>
+    <button class="primary" style="margin-top:14px" onclick="goHome()">ホームへ戻る</button>
+  </section>
+  <footer>問題データ：questions.json / ブラウザ内に履歴保存</footer>
+</main>
+<script>
+let QUESTIONS=[];
+let mode='practice';
+let queue=[];
+let current=null;
+let answered=false;
+let examCorrect=0;
+let examTotal=0;
+let examIndex=0;
+const LS_KEY='kyukyu_learning_v1';
+function loadState(){
+  try{return JSON.parse(localStorage.getItem(LS_KEY))||{correct:{},wrong:{},bookmarks:{}}}catch(e){return {correct:{},wrong:{},bookmarks:{}}}
+}
+function saveState(s){localStorage.setItem(LS_KEY,JSON.stringify(s))}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function normAnswer(arr){return [...arr].map(Number).sort((a,b)=>a-b).join(',')}
+function filterQuestions(){
+  const cat=document.getElementById('categorySelect').value;
+  return QUESTIONS.filter(q=>cat==='all'||q.category===cat);
+}
+async function init(){
+  try{
+    const res=await fetch('questions.json',{cache:'no-store'});
+    QUESTIONS=await res.json();
+  }catch(e){
+    alert('questions.jsonを読み込めませんでした。GitHub Pages等のWeb公開環境で開いてください。');
+    return;
+  }
+  const cats=[...new Set(QUESTIONS.map(q=>q.category).filter(Boolean))].sort();
+  const sel=document.getElementById('categorySelect');
+  cats.forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o)});
+  renderHomeStats();
+}
+function renderHomeStats(){
+  const s=loadState();
+  const list=filterQuestions();
+  document.getElementById('totalCount').textContent=list.length;
+  document.getElementById('correctCount').textContent=Object.keys(s.correct||{}).length;
+  document.getElementById('wrongCount').textContent=Object.keys(s.wrong||{}).length;
+}
+function goHome(){
+  document.getElementById('home').classList.remove('hidden');
+  document.getElementById('quiz').classList.add('hidden');
+  document.getElementById('summary').classList.add('hidden');
+  renderHomeStats();
+}
+function startPractice(){
+  mode='practice'; examCorrect=0; examTotal=0; examIndex=0;
+  queue=shuffle([...filterQuestions()]);
+  if(!queue.length)return alert('この分野の問題がありません。');
+  showQuiz(); nextQuestion();
+}
+function startExam(){
+  mode='exam'; examCorrect=0; examTotal=50; examIndex=0;
+  const list=shuffle([...filterQuestions()]);
+  if(list.length<50 && !confirm('この分野は50問未満です。ある分だけ出題します。'))return;
+  queue=list.slice(0,50);
+  examTotal=queue.length;
+  showQuiz(); nextQuestion();
+}
+function startMistakes(){
+  mode='mistakes'; examCorrect=0; examTotal=0; examIndex=0;
+  const s=loadState();
+  const ids=new Set(Object.keys(s.wrong||{}).map(Number));
+  queue=shuffle(filterQuestions().filter(q=>ids.has(q.id)));
+  if(!queue.length)return alert('間違えた問題がまだありません。');
+  showQuiz(); nextQuestion();
+}
+function showQuiz(){
+  document.getElementById('home').classList.add('hidden');
+  document.getElementById('summary').classList.add('hidden');
+  document.getElementById('quiz').classList.remove('hidden');
+}
+function nextQuestion(){
+  if(mode==='exam' && examIndex>=examTotal){return showSummary()}
+  if(queue.length===0){queue=shuffle([...filterQuestions()]); if(!queue.length)return goHome();}
+  current=queue.shift(); answered=false;
+  if(mode==='exam')examIndex++;
+  renderQuestion();
+}
+function renderQuestion(){
+  document.getElementById('resultBox').className='result';
+  document.getElementById('resultBox').textContent='';
+  document.getElementById('sourceBox').style.display='none';
+  document.getElementById('nextBtn').classList.add('hidden');
+  document.getElementById('bookmarkBtn').classList.add('hidden');
+  document.getElementById('answerBtn').classList.remove('hidden');
+  const modeName=mode==='practice'?'練習モード':mode==='exam'?'50問モード':'間違い復習モード';
+  document.getElementById('modeInfo').textContent=mode==='exam'?`${modeName}：${examIndex}/${examTotal}`:modeName;
+  document.getElementById('progress').style.width=mode==='exam'?`${(examIndex/examTotal)*100}%`:'0%';
+  document.getElementById('qMeta').textContent=`問題 ${current.id}`;
+  document.getElementById('badges').innerHTML=`<span class="pill">${current.level||'未分類'}</span><span class="pill">${current.category||'未分類'}</span><span class="pill">${current.answer.length}個選択</span>`;
+  document.getElementById('questionText').textContent=current.question;
+  const box=document.getElementById('choicesBox'); box.innerHTML='';
+  current.choices.forEach((c,i)=>{
+    const n=i+1;
+    const label=document.createElement('label'); label.className='choice';
+    label.innerHTML=`<input type="${current.answer.length>1?'checkbox':'radio'}" name="choice" value="${n}"><span>${['①','②','③','④','⑤'][i]} ${c}</span>`;
+    label.onclick=()=>setTimeout(()=>label.classList.toggle('selected',label.querySelector('input').checked),0);
+    box.appendChild(label);
+  });
+}
+function checkAnswer(){
+  if(answered)return;
+  const selected=[...document.querySelectorAll('input[name=choice]:checked')].map(e=>Number(e.value));
+  if(selected.length===0)return alert('選択肢を選んでください。');
+  const ok=normAnswer(selected)===normAnswer(current.answer);
+  answered=true;
+  const s=loadState();
+  if(ok){s.correct[current.id]=Date.now(); delete s.wrong[current.id]; if(mode==='exam')examCorrect++;}
+  else{s.wrong[current.id]=Date.now();}
+  saveState(s);
+  document.querySelectorAll('.choice').forEach((el,idx)=>{
+    const n=idx+1;
+    if(current.answer.includes(n))el.classList.add('correct');
+    else if(selected.includes(n))el.classList.add('wrong');
+  });
+  const rb=document.getElementById('resultBox');
+  rb.className='result '+(ok?'ok':'ng');
+  rb.textContent=ok?'正解！':'不正解';
+  const ans=current.answer.map(n=>['①','②','③','④','⑤'][n-1]).join('・');
+  const src=(current.source&&current.source!=='未設定')?`${current.source} ${current.page||''}`:'未設定';
+  const sb=document.getElementById('sourceBox');
+  sb.innerHTML=`<b>正答：</b>${ans}<br><b>出典：</b>${src}`;
+  sb.style.display='block';
+  document.getElementById('answerBtn').classList.add('hidden');
+  document.getElementById('nextBtn').classList.remove('hidden');
+  document.getElementById('bookmarkBtn').classList.remove('hidden');
+  renderHomeStats();
+}
+function toggleBookmark(){
+  const s=loadState();
+  if(s.bookmarks[current.id]){delete s.bookmarks[current.id]; alert('ブックマークを解除しました');}
+  else{s.bookmarks[current.id]=Date.now(); alert('ブックマークしました');}
+  saveState(s);
+}
+function showSummary(){
+  document.getElementById('quiz').classList.add('hidden');
+  document.getElementById('summary').classList.remove('hidden');
+  document.getElementById('sumTotal').textContent=examTotal;
+  document.getElementById('sumCorrect').textContent=examCorrect;
+  document.getElementById('sumRate').textContent=Math.round((examCorrect/examTotal)*100)+'%';
+}
+function resetToday(){
+  if(confirm('正解・間違い・ブックマーク履歴をすべて削除しますか？')){localStorage.removeItem(LS_KEY);renderHomeStats();}
+}
+init();
+</script>
+</body>
+</html>

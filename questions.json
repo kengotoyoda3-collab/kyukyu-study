@@ -1,0 +1,10185 @@
+[
+  {
+    "id": 1,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "頭部外傷後に意識清明期を認める場合、最も疑うべきものはどれか。",
+    "choices": [
+      "脳振盪",
+      "急性硬膜外血腫",
+      "急性硬膜下血腫",
+      "脳挫傷",
+      "びまん性軸索損傷"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 2,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "受傷直後から深昏睡状態が持続する頭部外傷で最も考えられるものはどれか。",
+    "choices": [
+      "脳振盪",
+      "急性硬膜外血腫",
+      "びまん性軸索損傷",
+      "頭皮挫創",
+      "頭蓋骨線状骨折"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 3,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "頭蓋底骨折を疑う所見はどれか。",
+    "choices": [
+      "血尿",
+      "耳漏",
+      "吐血",
+      "鼻出血",
+      "喀血"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P123",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 4,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "胸部外傷で片側呼吸音の減弱を認めた。最も考えられる病態はどれか。",
+    "choices": [
+      "肺塞栓症",
+      "心筋梗塞",
+      "気胸",
+      "脳卒中",
+      "肝損傷"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 5,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "緊張性気胸で特徴的な打診所見はどれか。",
+    "choices": [
+      "濁音",
+      "鼓音",
+      "金属性音",
+      "腸雑音",
+      "ラ音"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 6,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "フレイルチェストで認められる異常呼吸はどれか。",
+    "choices": [
+      "Kussmaul呼吸",
+      "Cheyne-Stokes呼吸",
+      "奇異呼吸",
+      "Biot呼吸",
+      "起坐呼吸"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 7,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "腹部外傷で出血性ショックを起こしやすい臓器はどれか。",
+    "choices": [
+      "胃",
+      "小腸",
+      "肝臓",
+      "直腸",
+      "膀胱"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P130～131",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 8,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "骨盤骨折で大量出血の主な貯留部位はどれか。",
+    "choices": [
+      "胸腔",
+      "腹腔",
+      "後腹膜腔",
+      "心嚢",
+      "縦隔"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 9,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "骨折部位と交通する創を認める骨折を何というか。",
+    "choices": [
+      "不全骨折",
+      "閉鎖骨折",
+      "病的骨折",
+      "開放骨折",
+      "疲労骨折"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 10,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "捻挫で損傷する主な組織はどれか。",
+    "choices": [
+      "骨",
+      "靭帯",
+      "筋膜",
+      "神経",
+      "軟骨"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 11,
+    "level": "標準",
+    "category": "外傷",
+    "question": "頭部外傷で二次性脳損傷を防ぐため最も重要なのはどれか。",
+    "choices": [
+      "血糖測定",
+      "気道確保",
+      "四肢固定",
+      "血圧測定",
+      "体温測定"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 12,
+    "level": "標準",
+    "category": "外傷",
+    "question": "胸部外傷で外頸静脈怒張を認める病態として適切なのはどれか。",
+    "choices": [
+      "肺挫傷",
+      "肋骨骨折",
+      "心タンポナーデ",
+      "肺炎",
+      "気管支喘息"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 13,
+    "level": "標準",
+    "category": "外傷",
+    "question": "肺挫傷でみられる症状はどれか。",
+    "choices": [
+      "血痰",
+      "血尿",
+      "下血",
+      "耳漏",
+      "鼻漏"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 14,
+    "level": "標準",
+    "category": "外傷",
+    "question": "開放性気胸の創部処置として適切なのはどれか。",
+    "choices": [
+      "完全密封",
+      "開放放置",
+      "三辺テーピング",
+      "圧迫止血のみ",
+      "創部洗浄"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P129",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 15,
+    "level": "標準",
+    "category": "外傷",
+    "question": "胸部大動脈損傷の発生機序として正しいのはどれか。",
+    "choices": [
+      "圧挫",
+      "熱傷",
+      "ずれ（剪断力）",
+      "感染",
+      "血栓"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～127",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 16,
+    "level": "標準",
+    "category": "外傷",
+    "question": "腹膜刺激症状に含まれるものはどれか。",
+    "choices": [
+      "チアノーゼ",
+      "ブルンベルグ徴候",
+      "奇異呼吸",
+      "頸静脈怒張",
+      "血痰"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P131",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 17,
+    "level": "標準",
+    "category": "外傷",
+    "question": "下位肋骨骨折で最も注意すべき合併損傷はどれか。",
+    "choices": [
+      "気管損傷",
+      "肝損傷",
+      "心筋挫傷",
+      "食道損傷",
+      "脾動脈瘤"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 18,
+    "level": "標準",
+    "category": "外傷",
+    "question": "骨盤骨折に合併しやすい損傷はどれか。",
+    "choices": [
+      "胃穿孔",
+      "気胸",
+      "膀胱破裂",
+      "心タンポナーデ",
+      "脳挫傷"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 19,
+    "level": "標準",
+    "category": "外傷",
+    "question": "骨盤骨折で観察すべき所見はどれか。",
+    "choices": [
+      "外尿道口出血",
+      "耳出血",
+      "鼻漏",
+      "喀血",
+      "血便"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 20,
+    "level": "標準",
+    "category": "外傷",
+    "question": "四肢の主要動脈損傷で最も重要な観察項目はどれか。",
+    "choices": [
+      "発汗",
+      "聴力",
+      "末梢脈拍",
+      "呼吸音",
+      "腸雑音"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 21,
+    "level": "難問",
+    "category": "外傷",
+    "question": "胸部外傷で「片側呼吸音消失」「頸静脈怒張」「血圧低下」を認める。最も考えられる病態はどれか。",
+    "choices": [
+      "肺挫傷",
+      "血胸",
+      "緊張性気胸",
+      "心筋挫傷",
+      "大動脈損傷"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 22,
+    "level": "難問",
+    "category": "外傷",
+    "question": "圧挫症候群（クラッシュ症候群）の原因として最も適切なのはどれか。",
+    "choices": [
+      "短時間の局所打撲",
+      "長時間の骨格筋圧迫",
+      "高体温",
+      "敗血症",
+      "感電"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 23,
+    "level": "難問",
+    "category": "外傷",
+    "question": "鈍的外傷でショック状態を呈する場合、必ず疑うべき損傷はどれか。",
+    "choices": [
+      "手関節捻挫",
+      "肋骨骨折",
+      "骨盤骨折",
+      "鼻骨骨折",
+      "歯牙損傷"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 24,
+    "level": "難問",
+    "category": "外傷",
+    "question": "胸部外傷において腸音を左胸部で聴取した。最も考えられる病態はどれか。",
+    "choices": [
+      "肺挫傷",
+      "血胸",
+      "心タンポナーデ",
+      "横隔膜破裂",
+      "気管支断裂"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 25,
+    "level": "難問",
+    "category": "外傷",
+    "question": "頭部外傷後に意識障害が短時間で回復し、局所神経症状を認めない場合の診断として最も適切なのはどれか。",
+    "choices": [
+      "急性硬膜外血腫",
+      "脳振盪",
+      "脳挫傷",
+      "急性硬膜下血腫",
+      "脳内血腫"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 26,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "頭部外傷で除皮質硬直を認めた場合、最も疑われるのはどれか。",
+    "choices": [
+      "中枢神経障害",
+      "肺挫傷",
+      "心筋挫傷",
+      "気胸",
+      "腹膜炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P123",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 27,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "頭蓋底骨折でみられる所見はどれか。",
+    "choices": [
+      "血尿",
+      "耳出血",
+      "下血",
+      "血痰",
+      "吐血"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P123",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 28,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "肺挫傷で認められやすい症状はどれか。",
+    "choices": [
+      "血痰",
+      "血尿",
+      "下血",
+      "黄疸",
+      "耳漏"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 29,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "心タンポナーデでみられやすい所見はどれか。",
+    "choices": [
+      "頸静脈怒張",
+      "縮瞳",
+      "散瞳",
+      "腸雑音亢進",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 30,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "横隔膜破裂で左胸部に聴取されることがあるのはどれか。",
+    "choices": [
+      "心雑音",
+      "腸音",
+      "血管雑音",
+      "捻髪音",
+      "喘鳴"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 31,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "腹部実質臓器に該当するのはどれか。",
+    "choices": [
+      "胃",
+      "小腸",
+      "肝臓",
+      "大腸",
+      "膀胱"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P130",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 32,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "腹膜炎の原因となりやすいのはどれか。",
+    "choices": [
+      "骨折",
+      "消化管穿孔",
+      "気胸",
+      "心筋挫傷",
+      "脳振盪"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P131",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 33,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "骨盤骨折で大量出血の原因となりやすい血管はどれか。",
+    "choices": [
+      "腋窩動脈",
+      "内腸骨動脈",
+      "橈骨動脈",
+      "鎖骨下動脈",
+      "大腿動脈"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 34,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "四肢外傷の観察で最も重要なのはどれか。",
+    "choices": [
+      "瞳孔径",
+      "末梢循環",
+      "腸雑音",
+      "頸静脈",
+      "呼気臭"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 35,
+    "level": "基礎",
+    "category": "外傷",
+    "question": "開放骨折で注意すべき合併症はどれか。",
+    "choices": [
+      "肺炎",
+      "骨髄炎",
+      "胆嚢炎",
+      "膀胱炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 36,
+    "level": "標準",
+    "category": "外傷",
+    "question": "交通事故後、意識清明であったが30分後から意識レベルが低下してきた。最も疑うべきものはどれか。",
+    "choices": [
+      "脳振盪",
+      "急性硬膜外血腫",
+      "てんかん",
+      "髄膜炎",
+      "脳梗塞"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 37,
+    "level": "標準",
+    "category": "外傷",
+    "question": "胸部外傷で眼球結膜に点状出血を認めた。考えられる病態はどれか。",
+    "choices": [
+      "肺塞栓",
+      "胸部圧迫症",
+      "気胸",
+      "血胸",
+      "横隔膜破裂"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 38,
+    "level": "標準",
+    "category": "外傷",
+    "question": "心筋挫傷で特に注意すべき所見はどれか。",
+    "choices": [
+      "腹痛",
+      "不整脈",
+      "血尿",
+      "耳漏",
+      "血痰"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 39,
+    "level": "標準",
+    "category": "外傷",
+    "question": "胸部大動脈損傷が発生しやすい部位はどれか。",
+    "choices": [
+      "上行大動脈",
+      "大動脈弁",
+      "左鎖骨下動脈分岐部付近",
+      "腹部大動脈",
+      "総頸動脈"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～127",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 40,
+    "level": "標準",
+    "category": "外傷",
+    "question": "腹部外傷でシートベルト損傷に関連しやすいのはどれか。",
+    "choices": [
+      "腸間膜損傷",
+      "肺挫傷",
+      "心筋挫傷",
+      "頭蓋底骨折",
+      "顔面骨骨折"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P131",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 41,
+    "level": "標準",
+    "category": "外傷",
+    "question": "腹膜刺激症状に含まれるものを2つ選べ。",
+    "choices": [
+      "ブルンベルグ徴候",
+      "筋性防御",
+      "縮瞳",
+      "チアノーゼ",
+      "頸静脈怒張"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P131",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 42,
+    "level": "標準",
+    "category": "外傷",
+    "question": "骨盤骨折に合併しやすい損傷を2つ選べ。",
+    "choices": [
+      "尿道損傷",
+      "膀胱破裂",
+      "脳挫傷",
+      "肺炎",
+      "気管支断裂"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 43,
+    "level": "標準",
+    "category": "外傷",
+    "question": "四肢主要動脈損傷で認められる所見を2つ選べ。",
+    "choices": [
+      "冷感",
+      "蒼白",
+      "頸静脈怒張",
+      "耳漏",
+      "血痰"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 44,
+    "level": "標準",
+    "category": "外傷",
+    "question": "胸部外傷で緊張性気胸を疑う所見を2つ選べ。",
+    "choices": [
+      "頸静脈怒張",
+      "片側呼吸音減弱",
+      "腹膜刺激症状",
+      "血尿",
+      "吐血"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 45,
+    "level": "標準",
+    "category": "外傷",
+    "question": "肺挫傷で認められる症状を2つ選べ。",
+    "choices": [
+      "呼吸困難",
+      "血痰",
+      "耳漏",
+      "血尿",
+      "黄疸"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 46,
+    "level": "難問",
+    "category": "外傷",
+    "question": "前胸部刺創、頸静脈怒張、心音減弱、血圧低下を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "緊張性気胸",
+      "肺挫傷",
+      "心タンポナーデ",
+      "横隔膜破裂",
+      "肺塞栓症"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 47,
+    "level": "難問",
+    "category": "外傷",
+    "question": "胸部外傷で皮下気腫を認めた。最も疑うべき損傷を2つ選べ。",
+    "choices": [
+      "肺損傷",
+      "気管・気管支損傷",
+      "胃穿孔",
+      "肝損傷",
+      "脾損傷"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 48,
+    "level": "難問",
+    "category": "外傷",
+    "question": "骨盤骨折患者を移動させる際に最も注意すべき理由はどれか。",
+    "choices": [
+      "感染予防",
+      "出血増悪",
+      "気胸予防",
+      "誤嚥予防",
+      "痙攣予防"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 49,
+    "level": "難問",
+    "category": "外傷",
+    "question": "クラッシュ症候群について正しいのはどれか。",
+    "choices": [
+      "圧迫直後に必ず発症する",
+      "長時間の筋圧迫で生じる",
+      "小児のみに発症する",
+      "骨折が必須である",
+      "頭部外傷に特有である"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 50,
+    "level": "難問",
+    "category": "外傷",
+    "question": "受傷後、呼吸困難、頸静脈怒張、片側呼吸音消失を認める。救命上最も優先して考慮すべき病態はどれか。",
+    "choices": [
+      "肺挫傷",
+      "気管支喘息",
+      "緊張性気胸",
+      "誤嚥",
+      "肺炎"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 51,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "熱傷深度のうち、水疱形成を特徴とするものはどれか。",
+    "choices": [
+      "I度熱傷",
+      "浅達性II度熱傷",
+      "III度熱傷",
+      "電撃傷",
+      "化学熱傷"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P136",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 52,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "III度熱傷でみられる所見はどれか。",
+    "choices": [
+      "強い疼痛",
+      "水疱形成",
+      "発赤のみ",
+      "知覚鈍麻",
+      "発汗増加"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P136",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 53,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "一酸化炭素中毒で特に障害されるのはどれか。",
+    "choices": [
+      "酸素運搬",
+      "血小板機能",
+      "腎機能",
+      "肝機能",
+      "凝固機能"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 54,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "溺水で最も優先される初期対応はどれか。",
+    "choices": [
+      "血糖測定",
+      "気道・呼吸管理",
+      "尿量測定",
+      "採血",
+      "創処置"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P142～143",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 55,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "低体温症でみられやすい所見はどれか。",
+    "choices": [
+      "頻脈",
+      "高体温",
+      "意識障害",
+      "高血糖",
+      "高血圧"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P145～147",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 56,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "減圧症の原因となるのはどれか。",
+    "choices": [
+      "酸素過剰",
+      "窒素気泡",
+      "二酸化炭素貯留",
+      "一酸化炭素",
+      "硫化水素"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P150～152",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 57,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "感電傷で最も注意すべき合併症はどれか。",
+    "choices": [
+      "骨粗鬆症",
+      "不整脈",
+      "高血圧",
+      "黄疸",
+      "鼻出血"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P140",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 58,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "多発外傷で最優先に評価するものはどれか。",
+    "choices": [
+      "四肢変形",
+      "腹部膨満",
+      "ABC",
+      "既往歴",
+      "内服歴"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 59,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "ショックの共通所見として最も適切なのはどれか。",
+    "choices": [
+      "頻脈",
+      "徐脈",
+      "高体温",
+      "縮瞳",
+      "血圧上昇"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 60,
+    "level": "基礎",
+    "category": "熱傷・環境障害",
+    "question": "アナフィラキシーショックでみられやすい症状はどれか。",
+    "choices": [
+      "喘鳴",
+      "血尿",
+      "黄疸",
+      "耳漏",
+      "血痰"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 61,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "熱傷面積の評価法として成人で広く用いられるのはどれか。",
+    "choices": [
+      "Glasgow Coma Scale",
+      "Rule of Nines",
+      "Killip分類",
+      "APGAR Score",
+      "RTS"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P136",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 62,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "顔面熱傷で特に注意すべき病態はどれか。",
+    "choices": [
+      "骨折",
+      "気道熱傷",
+      "脳振盪",
+      "腹膜炎",
+      "腎損傷"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 63,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "一酸化炭素中毒で正しいのはどれか。",
+    "choices": [
+      "パルスオキシメータは正常値を示すことがある",
+      "必ずチアノーゼを呈する",
+      "必ず血圧低下を認める",
+      "必ず徐脈になる",
+      "必ず散瞳する"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 64,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "溺水傷病者で最も死因に直結する病態はどれか。",
+    "choices": [
+      "肝障害",
+      "呼吸不全",
+      "骨折",
+      "脱水",
+      "消化管出血"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P142～143",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 65,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "低体温症患者の取り扱いで適切なのはどれか。",
+    "choices": [
+      "激しく体を揺らす",
+      "愛護的に扱う",
+      "すぐ歩かせる",
+      "アルコールを飲ませる",
+      "強制的に運動させる"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P145～147",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 66,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "感電傷で発生しやすい致死的不整脈はどれか。",
+    "choices": [
+      "心房細動",
+      "心室細動",
+      "洞性頻脈",
+      "上室頻拍",
+      "房室ブロックⅠ度"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P140",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 67,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "ショックの徴候を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "血尿",
+      "縮瞳"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 68,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "アナフィラキシーショックで認める所見を2つ選べ。",
+    "choices": [
+      "蕁麻疹",
+      "喘鳴",
+      "耳漏",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 69,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "閉塞性ショックに分類されるものを2つ選べ。",
+    "choices": [
+      "緊張性気胸",
+      "心タンポナーデ",
+      "出血性ショック",
+      "敗血症性ショック",
+      "脱水"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 70,
+    "level": "標準",
+    "category": "熱傷・環境障害",
+    "question": "多発外傷患者で一次評価に含まれるものを2つ選べ。",
+    "choices": [
+      "気道評価",
+      "呼吸評価",
+      "CT検査",
+      "血液検査",
+      "MRI"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 71,
+    "level": "難問",
+    "category": "熱傷・環境障害",
+    "question": "住宅火災現場から救出された傷病者。顔面熱傷、嗄声、口腔内すす付着を認める。最も警戒すべき病態はどれか。",
+    "choices": [
+      "肺炎",
+      "気道熱傷",
+      "肋骨骨折",
+      "心筋挫傷",
+      "腹膜炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 72,
+    "level": "難問",
+    "category": "熱傷・環境障害",
+    "question": "一酸化炭素中毒患者でSpO₂99％を示している。最も適切な判断はどれか。",
+    "choices": [
+      "中毒を否定できる",
+      "酸素化は正常である",
+      "一酸化炭素中毒は否定できない",
+      "呼吸不全はない",
+      "入院不要である"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 73,
+    "level": "難問",
+    "category": "熱傷・環境障害",
+    "question": "雪山で発見された低体温症患者。脈拍触知困難であるが、安易な体動を避ける理由として最も適切なのはどれか。",
+    "choices": [
+      "誤嚥予防",
+      "不整脈誘発",
+      "脳圧上昇",
+      "血糖上昇",
+      "脱水予防"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P145～147",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 74,
+    "level": "難問",
+    "category": "熱傷・環境障害",
+    "question": "クラッシュ症候群で圧迫解除後に急変する主な原因として最も適切なのはどれか。",
+    "choices": [
+      "高血糖",
+      "筋細胞崩壊産物の循環流入",
+      "低体温",
+      "高体温",
+      "脳浮腫"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 75,
+    "level": "難問",
+    "category": "熱傷・環境障害",
+    "question": "多発外傷患者の初期対応で最も優先されるのはどれか。",
+    "choices": [
+      "骨折部の固定",
+      "詳細な神経学的評価",
+      "生命危機病態の是正",
+      "既往歴聴取",
+      "疼痛評価"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 76,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "脳卒中を疑う症状として代表的なものはどれか。",
+    "choices": [
+      "血尿",
+      "片麻痺",
+      "黄疸",
+      "腹痛",
+      "下血"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 77,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "くも膜下出血で特徴的な症状はどれか。",
+    "choices": [
+      "突然の激しい頭痛",
+      "血痰",
+      "胸痛",
+      "腹部膨満",
+      "血尿"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～95",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 78,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "てんかん重積状態で最も問題となるのはどれか。",
+    "choices": [
+      "骨折",
+      "呼吸障害",
+      "黄疸",
+      "難聴",
+      "視力低下"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P158～159",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 79,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "気管支喘息発作でみられる呼吸音はどれか。",
+    "choices": [
+      "湿性ラ音",
+      "喘鳴",
+      "腸音",
+      "心雑音",
+      "捻髪音"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～75",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 80,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "急性心筋梗塞で最も代表的な症状はどれか。",
+    "choices": [
+      "背部痛",
+      "胸痛",
+      "血尿",
+      "耳痛",
+      "腹満"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 81,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "心肺停止の確認で最も重要なのはどれか。",
+    "choices": [
+      "血圧",
+      "呼吸と反応",
+      "体温",
+      "血糖",
+      "瞳孔径"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P86",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 82,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "糖尿病患者で意識障害を認めた場合、まず確認すべきものはどれか。",
+    "choices": [
+      "血糖値",
+      "尿量",
+      "体温",
+      "視力",
+      "身長"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P163",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 83,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "アナフィラキシーで特徴的な皮膚症状はどれか。",
+    "choices": [
+      "紫斑",
+      "蕁麻疹",
+      "黄疸",
+      "発汗",
+      "蒼白"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92～93",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 84,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "急性心不全でみられやすい症状はどれか。",
+    "choices": [
+      "起坐呼吸",
+      "血尿",
+      "耳漏",
+      "下血",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～75",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 85,
+    "level": "基礎",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "脳卒中評価で広く用いられる観察項目はどれか。",
+    "choices": [
+      "顔面麻痺",
+      "爪変形",
+      "黄疸",
+      "腹囲",
+      "身長"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 86,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "突然の激しい頭痛と嘔吐を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "緊張型頭痛",
+      "くも膜下出血",
+      "副鼻腔炎",
+      "片頭痛",
+      "髄膜炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～95",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 87,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "脳卒中を疑う患者で認められる所見を2つ選べ。",
+    "choices": [
+      "構音障害",
+      "片麻痺",
+      "血尿",
+      "黄疸",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 88,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "重症喘息発作で認められる所見はどれか。",
+    "choices": [
+      "呼気延長",
+      "喘鳴",
+      "徐呼吸",
+      "耳漏",
+      "黄疸"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～75",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 89,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "急性冠症候群を疑う症状を2つ選べ。",
+    "choices": [
+      "胸部圧迫感",
+      "冷汗",
+      "血尿",
+      "下血",
+      "黄疸"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 90,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "急性心不全で認められる所見を2つ選べ。",
+    "choices": [
+      "起坐呼吸",
+      "湿性ラ音",
+      "耳漏",
+      "血尿",
+      "散瞳"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～75",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 91,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "低血糖で認められる症状を2つ選べ。",
+    "choices": [
+      "発汗",
+      "意識障害",
+      "黄疸",
+      "下血",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P163",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 92,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "心肺停止患者に対する胸骨圧迫について正しいのはどれか。",
+    "choices": [
+      "中断を最小限にする",
+      "1分ごとに停止する",
+      "呼吸確認後に行う",
+      "脈拍確認を優先する",
+      "血圧測定後に開始する"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P86",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 93,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "アナフィラキシーショックの初期症状として適切なのはどれか。",
+    "choices": [
+      "蕁麻疹",
+      "呼吸困難",
+      "血尿",
+      "耳漏",
+      "黄疸"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P92～93",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 94,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "脳卒中患者の評価でFASTに含まれるものを2つ選べ。",
+    "choices": [
+      "Face",
+      "Arm",
+      "Temperature",
+      "Trauma",
+      "Thorax"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 95,
+    "level": "標準",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "CPA患者で質の高い胸骨圧迫の条件を2つ選べ。",
+    "choices": [
+      "十分な深さ",
+      "完全な胸郭復元",
+      "頻回中断",
+      "浅い圧迫",
+      "長時間脈拍確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P86",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 96,
+    "level": "難問",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "突然発症の右片麻痺、構音障害を認める。現場で最優先に考えるべき病態はどれか。",
+    "choices": [
+      "低血糖",
+      "脳卒中",
+      "肺炎",
+      "腹膜炎",
+      "胆石症"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 97,
+    "level": "難問",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "喘息患者が会話困難、著明な呼吸困難を呈している。最も重症度が高いと判断する根拠はどれか。",
+    "choices": [
+      "発汗",
+      "会話困難",
+      "頻脈",
+      "咳嗽",
+      "不眠"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～75",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 98,
+    "level": "難問",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "胸痛、冷汗、顔面蒼白を認める傷病者で最も優先して疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "胃炎",
+      "肺炎",
+      "胆石症",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 99,
+    "level": "難問",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "CPA患者において胸骨圧迫中断が最も許容される場面はどれか。",
+    "choices": [
+      "搬送準備",
+      "AED解析",
+      "モニター装着",
+      "情報聴取",
+      "記録"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P86",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 100,
+    "level": "難問",
+    "category": "神経・呼吸・循環・CPA",
+    "question": "意識障害患者に対し、脳卒中・低血糖・低酸素血症を鑑別するために現場で最優先に評価すべきものを2つ選べ。",
+    "choices": [
+      "血糖値",
+      "酸素化状態",
+      "身長",
+      "体重",
+      "視力"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P163",
+    "reference_topic": "問題別照合済み",
+    "reference_accuracy": "question_exact_or_near"
+  },
+  {
+    "id": 101,
+    "level": "基礎",
+    "category": "中毒",
+    "question": "有機リン中毒で特徴的な症状はどれか。",
+    "choices": [
+      "散瞳",
+      "頻脈",
+      "縮瞳",
+      "高血糖",
+      "高体温"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P152～153",
+    "reference_topic": "中毒",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 102,
+    "level": "基礎",
+    "category": "中毒",
+    "question": "一酸化炭素中毒で障害される主な機能はどれか。",
+    "choices": [
+      "血液凝固",
+      "酸素運搬",
+      "腎機能",
+      "肝機能",
+      "消化機能"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "一酸化炭素中毒",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 103,
+    "level": "基礎",
+    "category": "神経救急",
+    "question": "脳卒中を疑う症状として適切なのはどれか。",
+    "choices": [
+      "血尿",
+      "片麻痺",
+      "黄疸",
+      "吐血",
+      "腹痛"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 104,
+    "level": "基礎",
+    "category": "神経救急",
+    "question": "くも膜下出血に特徴的な症状はどれか。",
+    "choices": [
+      "徐々に増悪する頭痛",
+      "突然の激しい頭痛",
+      "背部痛",
+      "腹痛",
+      "血尿"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P99～101",
+    "reference_topic": "頭痛・くも膜下出血を疑う症状",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 105,
+    "level": "基礎",
+    "category": "呼吸器救急",
+    "question": "気管支喘息で特徴的な呼吸音はどれか。",
+    "choices": [
+      "捻髪音",
+      "喘鳴",
+      "腸音",
+      "心雑音",
+      "水泡音"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 106,
+    "level": "基礎",
+    "category": "呼吸器救急",
+    "question": "COPD急性増悪でみられやすい症状はどれか。",
+    "choices": [
+      "呼吸困難",
+      "血尿",
+      "黄疸",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 107,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "急性冠症候群の主症状はどれか。",
+    "choices": [
+      "胸痛",
+      "血尿",
+      "腹痛",
+      "耳痛",
+      "黄疸"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 108,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "急性心不全で認めやすい呼吸様式はどれか。",
+    "choices": [
+      "起坐呼吸",
+      "Kussmaul呼吸",
+      "Biot呼吸",
+      "無呼吸",
+      "奇異呼吸"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 109,
+    "level": "基礎",
+    "category": "CPA・蘇生",
+    "question": "AEDが解析を行う目的はどれか。",
+    "choices": [
+      "血圧測定",
+      "除細動適応判断",
+      "血糖測定",
+      "呼吸評価",
+      "体温測定"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 110,
+    "level": "基礎",
+    "category": "CPA・蘇生",
+    "question": "心肺停止確認で最も重要なのはどれか。",
+    "choices": [
+      "体温",
+      "呼吸と反応",
+      "血糖",
+      "SpO₂",
+      "血圧"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～80",
+    "reference_topic": "観察と生理学的評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 111,
+    "level": "標準",
+    "category": "中毒",
+    "question": "有機リン中毒で認める症状を2つ選べ。",
+    "choices": [
+      "縮瞳",
+      "流涎",
+      "散瞳",
+      "皮膚乾燥",
+      "高血圧"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P152～153",
+    "reference_topic": "中毒",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 112,
+    "level": "標準",
+    "category": "中毒",
+    "question": "一酸化炭素中毒で正しいものを2つ選べ。",
+    "choices": [
+      "頭痛を認める",
+      "SpO₂が正常値を示すことがある",
+      "必ずチアノーゼを認める",
+      "必ず徐脈となる",
+      "必ず意識清明である"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～80",
+    "reference_topic": "観察と生理学的評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 113,
+    "level": "標準",
+    "category": "神経救急",
+    "question": "FAST評価に含まれるものを2つ選べ。",
+    "choices": [
+      "Face",
+      "Arm",
+      "Temperature",
+      "Thorax",
+      "Trauma"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 114,
+    "level": "標準",
+    "category": "神経救急",
+    "question": "脳卒中で認める所見を2つ選べ。",
+    "choices": [
+      "構音障害",
+      "片麻痺",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 115,
+    "level": "標準",
+    "category": "呼吸器救急",
+    "question": "重症喘息発作を示唆する所見を2つ選べ。",
+    "choices": [
+      "会話困難",
+      "呼気延長",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 116,
+    "level": "標準",
+    "category": "呼吸器救急",
+    "question": "緊張性気胸を疑う所見を2つ選べ。",
+    "choices": [
+      "頸静脈怒張",
+      "呼吸音減弱",
+      "黄疸",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 117,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "急性冠症候群で認めやすい所見を2つ選べ。",
+    "choices": [
+      "胸部圧迫感",
+      "冷汗",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 118,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "急性心不全で認める所見を2つ選べ。",
+    "choices": [
+      "起坐呼吸",
+      "湿性ラ音",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 119,
+    "level": "標準",
+    "category": "CPA・蘇生",
+    "question": "質の高い胸骨圧迫の条件を2つ選べ。",
+    "choices": [
+      "十分な深さ",
+      "完全な胸郭復元",
+      "頻回の中断",
+      "浅い圧迫",
+      "長時間の脈拍確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 120,
+    "level": "標準",
+    "category": "CPA・蘇生",
+    "question": "BLSにおいて重要な項目を2つ選べ。",
+    "choices": [
+      "胸骨圧迫",
+      "AED",
+      "CT検査",
+      "採血",
+      "MRI"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 121,
+    "level": "難問",
+    "category": "中毒",
+    "question": "農薬散布後に意識障害、縮瞳、流涎、発汗を認めた。最も疑われる中毒はどれか。",
+    "choices": [
+      "シアン化合物",
+      "有機リン",
+      "一酸化炭素",
+      "メタノール",
+      "アセトアミノフェン"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "一酸化炭素中毒",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 122,
+    "level": "難問",
+    "category": "神経救急",
+    "question": "突然の激しい頭痛、嘔吐、項部硬直を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "脳梗塞",
+      "くも膜下出血",
+      "緊張型頭痛",
+      "副鼻腔炎",
+      "髄膜炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P99～101",
+    "reference_topic": "頭痛・項部硬直を伴う疾患",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 123,
+    "level": "難問",
+    "category": "呼吸器救急",
+    "question": "著明な呼吸困難、頸静脈怒張、片側呼吸音消失を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "肺炎",
+      "緊張性気胸",
+      "気管支喘息",
+      "COPD",
+      "肺結核"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 124,
+    "level": "難問",
+    "category": "循環器救急",
+    "question": "胸痛、冷汗、顔面蒼白を認める患者で最も優先して疑うべき疾患はどれか。",
+    "choices": [
+      "胃炎",
+      "急性心筋梗塞",
+      "肺炎",
+      "胆石症",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P133",
+    "reference_topic": "四肢外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 125,
+    "level": "難問",
+    "category": "CPA・蘇生",
+    "question": "心肺停止患者に対する胸骨圧迫中断が許容される場面として最も適切なのはどれか。",
+    "choices": [
+      "情報聴取",
+      "AED解析",
+      "搬送準備",
+      "記録",
+      "静脈路確保"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 126,
+    "level": "基礎",
+    "category": "大動脈解離",
+    "question": "急性大動脈解離で最も特徴的な症状はどれか。",
+    "choices": [
+      "発熱",
+      "突然発症の激しい胸背部痛",
+      "咳嗽",
+      "下痢",
+      "血尿"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～111",
+    "reference_topic": "胸痛・腰痛・背部痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 127,
+    "level": "基礎",
+    "category": "大動脈解離",
+    "question": "大動脈解離で認めることがある所見はどれか。",
+    "choices": [
+      "血圧左右差",
+      "黄疸",
+      "耳漏",
+      "下血",
+      "喘鳴"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 128,
+    "level": "基礎",
+    "category": "ショック",
+    "question": "ショックの共通症状として最も適切なのはどれか。",
+    "choices": [
+      "頻脈",
+      "黄疸",
+      "血尿",
+      "散瞳",
+      "耳漏"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 129,
+    "level": "基礎",
+    "category": "消化器救急",
+    "question": "吐血の原因として最も多いものはどれか。",
+    "choices": [
+      "上部消化管出血",
+      "気胸",
+      "脳卒中",
+      "心不全",
+      "腎不全"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 130,
+    "level": "基礎",
+    "category": "消化器救急",
+    "question": "急性虫垂炎で典型的な疼痛部位はどれか。",
+    "choices": [
+      "左胸部",
+      "右下腹部",
+      "左上腹部",
+      "右肩",
+      "背部"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P107～109",
+    "reference_topic": "腹痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 131,
+    "level": "基礎",
+    "category": "内分泌救急",
+    "question": "低血糖で認められやすい症状はどれか。",
+    "choices": [
+      "発汗",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 132,
+    "level": "基礎",
+    "category": "内分泌救急",
+    "question": "糖尿病患者の意識障害でまず確認すべきものはどれか。",
+    "choices": [
+      "血糖値",
+      "身長",
+      "体重",
+      "視力",
+      "聴力"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P163",
+    "reference_topic": "糖尿病・低血糖",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 133,
+    "level": "基礎",
+    "category": "小児救急",
+    "question": "熱性けいれんが最も多い年齢層はどれか。",
+    "choices": [
+      "新生児",
+      "乳幼児",
+      "学童",
+      "成人",
+      "高齢者"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P157～166",
+    "reference_topic": "小児救急",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 134,
+    "level": "基礎",
+    "category": "小児救急",
+    "question": "クループ症候群で特徴的な咳嗽はどれか。",
+    "choices": [
+      "犬吠様咳嗽",
+      "湿性咳嗽",
+      "血痰",
+      "無咳嗽",
+      "発作性咳嗽"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P157～166",
+    "reference_topic": "小児救急",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 135,
+    "level": "基礎",
+    "category": "小児救急",
+    "question": "小児の気道異物で最も重要な症状はどれか。",
+    "choices": [
+      "突然の呼吸困難",
+      "黄疸",
+      "下血",
+      "血尿",
+      "浮腫"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 136,
+    "level": "標準",
+    "category": "大動脈解離",
+    "question": "急性大動脈解離を疑う所見を2つ選べ。",
+    "choices": [
+      "胸背部痛",
+      "血圧左右差",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 137,
+    "level": "標準",
+    "category": "大動脈解離",
+    "question": "急性大動脈解離で認めることがある症状を2つ選べ。",
+    "choices": [
+      "意識障害",
+      "四肢虚血症状",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 138,
+    "level": "標準",
+    "category": "ショック",
+    "question": "ショックの徴候を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 139,
+    "level": "標準",
+    "category": "ショック",
+    "question": "出血性ショックの原因となるものを2つ選べ。",
+    "choices": [
+      "骨盤骨折",
+      "消化管出血",
+      "喘息",
+      "てんかん",
+      "クループ"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "骨盤骨折",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 140,
+    "level": "標準",
+    "category": "消化器救急",
+    "question": "腹膜刺激症状を2つ選べ。",
+    "choices": [
+      "筋性防御",
+      "ブルンベルグ徴候",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 141,
+    "level": "標準",
+    "category": "消化器救急",
+    "question": "腸閉塞で認めやすい症状を2つ選べ。",
+    "choices": [
+      "腹部膨満",
+      "嘔吐",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 142,
+    "level": "標準",
+    "category": "内分泌救急",
+    "question": "低血糖で認めやすい症状を2つ選べ。",
+    "choices": [
+      "発汗",
+      "意識障害",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 143,
+    "level": "標準",
+    "category": "内分泌救急",
+    "question": "糖尿病性ケトアシドーシスで認めやすい所見を2つ選べ。",
+    "choices": [
+      "脱水",
+      "頻呼吸",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 144,
+    "level": "標準",
+    "category": "小児救急",
+    "question": "重症クループ症候群で認めやすい所見を2つ選べ。",
+    "choices": [
+      "吸気性喘鳴",
+      "呼吸困難",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 145,
+    "level": "標準",
+    "category": "小児救急",
+    "question": "小児気道異物を疑う所見を2つ選べ。",
+    "choices": [
+      "突然の咳嗽",
+      "呼吸困難",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 146,
+    "level": "難問",
+    "category": "大動脈解離",
+    "question": "突然の胸背部痛を訴え、右上肢血圧180/90mmHg、左上肢血圧120/70mmHgであった。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "急性大動脈解離",
+      "肺炎",
+      "気胸",
+      "胃潰瘍"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 147,
+    "level": "難問",
+    "category": "ショック",
+    "question": "冷汗、頻脈、血圧低下を認める患者で最も優先して評価すべきものはどれか。",
+    "choices": [
+      "循環状態",
+      "視力",
+      "聴力",
+      "身長",
+      "体重"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 148,
+    "level": "難問",
+    "category": "消化器救急",
+    "question": "突然の激しい腹痛と筋性防御を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "消化管穿孔",
+      "気管支喘息",
+      "心不全",
+      "脳卒中",
+      "尿路結石"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P130～131",
+    "reference_topic": "腹部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 149,
+    "level": "難問",
+    "category": "内分泌救急",
+    "question": "意識障害を認める糖尿病患者で、現場で最優先に確認すべきものはどれか。",
+    "choices": [
+      "血糖値",
+      "視力",
+      "身長",
+      "体重",
+      "聴力"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P163",
+    "reference_topic": "糖尿病・低血糖",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 150,
+    "level": "難問",
+    "category": "小児救急",
+    "question": "幼児がピーナッツ摂取中に突然激しく咳込み、呼吸困難を呈した。最も疑うべき病態はどれか。",
+    "choices": [
+      "気道異物",
+      "肺炎",
+      "胃腸炎",
+      "くも膜下出血",
+      "糖尿病"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P99～101",
+    "reference_topic": "頭痛・くも膜下出血を疑う症状",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 151,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "心室細動（VF）の特徴はどれか。",
+    "choices": [
+      "規則正しい波形",
+      "心停止をきたす致死性不整脈",
+      "正常洞調律",
+      "徐脈性不整脈",
+      "上室性不整脈"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 152,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "心室頻拍（VT）で最も注意すべき合併症はどれか。",
+    "choices": [
+      "高血糖",
+      "心肺停止",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 153,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "急性冠症候群の原因として最も多いものはどれか。",
+    "choices": [
+      "冠動脈閉塞",
+      "肺炎",
+      "心膜炎",
+      "気胸",
+      "大動脈炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 154,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "急性心不全でみられる代表的症状はどれか。",
+    "choices": [
+      "起坐呼吸",
+      "血尿",
+      "黄疸",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 155,
+    "level": "基礎",
+    "category": "CPA・蘇生",
+    "question": "ROSCとは何を意味するか。",
+    "choices": [
+      "呼吸停止",
+      "自発循環再開",
+      "心停止確認",
+      "AED作動",
+      "気道閉塞"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 156,
+    "level": "基礎",
+    "category": "CPA・蘇生",
+    "question": "除細動の対象となる不整脈はどれか。",
+    "choices": [
+      "心静止",
+      "PEA",
+      "心室細動",
+      "洞性徐脈",
+      "房室ブロック"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 157,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "急性大動脈解離で認めることがある症状はどれか。",
+    "choices": [
+      "移動痛",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 158,
+    "level": "基礎",
+    "category": "CPA・蘇生",
+    "question": "PEAとはどれか。",
+    "choices": [
+      "心静止",
+      "電気活動はあるが有効な拍出がない状態",
+      "心室細動",
+      "正常洞調律",
+      "上室頻拍"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 159,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "肺水腫で特徴的な呼吸音はどれか。",
+    "choices": [
+      "湿性ラ音",
+      "喘鳴",
+      "腸音",
+      "心雑音",
+      "捻髪音のみ"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 160,
+    "level": "基礎",
+    "category": "CPA・蘇生",
+    "question": "AEDが推奨される理由はどれか。",
+    "choices": [
+      "血圧測定",
+      "除細動の早期実施",
+      "血糖測定",
+      "採血",
+      "尿検査"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 161,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "急性冠症候群を疑う所見を2つ選べ。",
+    "choices": [
+      "胸痛",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 162,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "急性心不全で認める所見を2つ選べ。",
+    "choices": [
+      "起坐呼吸",
+      "湿性ラ音",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 163,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "心原性ショックの原因を2つ選べ。",
+    "choices": [
+      "急性心筋梗塞",
+      "重症心不全",
+      "尿路感染症",
+      "クループ症候群",
+      "熱中症"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 164,
+    "level": "標準",
+    "category": "CPA・蘇生",
+    "question": "除細動適応となるリズムを2つ選べ。",
+    "choices": [
+      "心室細動",
+      "無脈性心室頻拍",
+      "心静止",
+      "PEA",
+      "洞性頻脈"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 165,
+    "level": "標準",
+    "category": "CPA・蘇生",
+    "question": "ROSC後管理で重要なものを2つ選べ。",
+    "choices": [
+      "呼吸管理",
+      "循環管理",
+      "身長測定",
+      "視力検査",
+      "聴力検査"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 166,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "大動脈解離で認めることがある所見を2つ選べ。",
+    "choices": [
+      "血圧左右差",
+      "移動痛",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 167,
+    "level": "標準",
+    "category": "CPA・蘇生",
+    "question": "可逆的原因検索でH's and T'sに含まれるものを2つ選べ。",
+    "choices": [
+      "低酸素",
+      "緊張性気胸",
+      "白内障",
+      "胃潰瘍",
+      "骨折"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 168,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "肺水腫で認める症状を2つ選べ。",
+    "choices": [
+      "呼吸困難",
+      "湿性ラ音",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 169,
+    "level": "標準",
+    "category": "CPA・蘇生",
+    "question": "質の高い胸骨圧迫の条件を2つ選べ。",
+    "choices": [
+      "十分な深さ",
+      "完全な胸郭復元",
+      "頻回の中断",
+      "浅い圧迫",
+      "長時間の脈拍確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 170,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "致死性不整脈を2つ選べ。",
+    "choices": [
+      "心室細動",
+      "無脈性心室頻拍",
+      "洞性頻脈",
+      "洞性徐脈",
+      "心房期外収縮"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 171,
+    "level": "難問",
+    "category": "循環器救急",
+    "question": "突然発症の胸背部痛に加え、右上肢と左上肢で著明な血圧差を認めた。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "急性大動脈解離",
+      "心膜炎",
+      "肺炎",
+      "気胸"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 172,
+    "level": "難問",
+    "category": "循環器救急",
+    "question": "急性心筋梗塞患者で血圧低下、冷汗、意識障害を認める。最も考えられる病態はどれか。",
+    "choices": [
+      "神経原性ショック",
+      "心原性ショック",
+      "アナフィラキシー",
+      "敗血症性ショック",
+      "熱中症"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 173,
+    "level": "難問",
+    "category": "CPA・蘇生",
+    "question": "モニター上VFを認めるCPA患者に対して最優先となる処置はどれか。",
+    "choices": [
+      "採血",
+      "除細動",
+      "尿道カテーテル",
+      "血糖測定",
+      "胸部X線"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 174,
+    "level": "難問",
+    "category": "CPA・蘇生",
+    "question": "ROSC後も意識障害が持続している。優先して管理すべきものを2つ選べ。",
+    "choices": [
+      "酸素化",
+      "血圧",
+      "身長",
+      "体重",
+      "視力"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 175,
+    "level": "難問",
+    "category": "CPA・蘇生",
+    "question": "CPA患者でPEAを認めた。対応として最も適切なのはどれか。",
+    "choices": [
+      "除細動を繰り返す",
+      "胸骨圧迫継続と可逆的原因検索",
+      "搬送を優先する",
+      "CPRを中止する",
+      "血圧測定を優先する"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 176,
+    "level": "基礎",
+    "category": "感染症救急",
+    "question": "敗血症でみられやすい症状はどれか。",
+    "choices": [
+      "発熱",
+      "黄疸",
+      "耳漏",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 177,
+    "level": "基礎",
+    "category": "感染症救急",
+    "question": "髄膜炎で特徴的な症状はどれか。",
+    "choices": [
+      "項部硬直",
+      "血尿",
+      "黄疸",
+      "下血",
+      "耳漏"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 178,
+    "level": "基礎",
+    "category": "アナフィラキシー",
+    "question": "アナフィラキシーで最も特徴的な皮膚症状はどれか。",
+    "choices": [
+      "蕁麻疹",
+      "黄疸",
+      "紫斑",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 179,
+    "level": "基礎",
+    "category": "アナフィラキシー",
+    "question": "アナフィラキシーで認めやすい呼吸器症状はどれか。",
+    "choices": [
+      "喘鳴",
+      "血痰",
+      "鼻出血",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 180,
+    "level": "基礎",
+    "category": "産婦人科救急",
+    "question": "正常妊娠期間として適切なのはどれか。",
+    "choices": [
+      "約20週",
+      "約30週",
+      "約40週",
+      "約50週",
+      "約60週"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P166～167",
+    "reference_topic": "産婦人科救急",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 181,
+    "level": "基礎",
+    "category": "産婦人科救急",
+    "question": "子宮外妊娠で特徴的な症状はどれか。",
+    "choices": [
+      "下腹部痛",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "喀血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 182,
+    "level": "基礎",
+    "category": "精神科救急",
+    "question": "自殺企図患者で最優先に確認すべきものはどれか。",
+    "choices": [
+      "ABC",
+      "家族構成",
+      "学歴",
+      "職歴",
+      "趣味"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 183,
+    "level": "基礎",
+    "category": "高齢者救急",
+    "question": "高齢者で脱水時に認めやすい症状はどれか。",
+    "choices": [
+      "意識障害",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "喀血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 184,
+    "level": "基礎",
+    "category": "高齢者救急",
+    "question": "高齢者で転倒後に注意すべき外傷はどれか。",
+    "choices": [
+      "大腿骨近位部骨折",
+      "爪損傷",
+      "歯肉炎",
+      "外耳炎",
+      "結膜炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P55・P170",
+    "reference_topic": "高齢者の特徴",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 185,
+    "level": "基礎",
+    "category": "感染症救急",
+    "question": "インフルエンザでみられやすい症状はどれか。",
+    "choices": [
+      "発熱",
+      "血尿",
+      "黄疸",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 186,
+    "level": "標準",
+    "category": "感染症救急",
+    "question": "敗血症を疑う所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "頻脈",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 187,
+    "level": "標準",
+    "category": "感染症救急",
+    "question": "髄膜炎で認めやすい所見を2つ選べ。",
+    "choices": [
+      "項部硬直",
+      "発熱",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 188,
+    "level": "標準",
+    "category": "アナフィラキシー",
+    "question": "アナフィラキシーで認める所見を2つ選べ。",
+    "choices": [
+      "蕁麻疹",
+      "喘鳴",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 189,
+    "level": "標準",
+    "category": "アナフィラキシー",
+    "question": "アナフィラキシーショックで認めやすい所見を2つ選べ。",
+    "choices": [
+      "呼吸困難",
+      "血圧低下",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 190,
+    "level": "標準",
+    "category": "産婦人科救急",
+    "question": "正常分娩の徴候を2つ選べ。",
+    "choices": [
+      "陣痛",
+      "破水",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 191,
+    "level": "標準",
+    "category": "産婦人科救急",
+    "question": "妊娠高血圧症候群で認めることがある所見を2つ選べ。",
+    "choices": [
+      "高血圧",
+      "けいれん",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 192,
+    "level": "標準",
+    "category": "精神科救急",
+    "question": "精神科救急患者対応で重要なものを2つ選べ。",
+    "choices": [
+      "安全確保",
+      "身体疾患評価",
+      "視力測定",
+      "身長測定",
+      "聴力測定"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P170～174",
+    "reference_topic": "精神科救急",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 193,
+    "level": "標準",
+    "category": "高齢者救急",
+    "question": "高齢者脱水で認めることがある所見を2つ選べ。",
+    "choices": [
+      "意識障害",
+      "頻脈",
+      "黄疸",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 194,
+    "level": "標準",
+    "category": "高齢者救急",
+    "question": "高齢者に多い転倒関連外傷を2つ選べ。",
+    "choices": [
+      "大腿骨近位部骨折",
+      "頭部外傷",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 195,
+    "level": "標準",
+    "category": "感染症救急",
+    "question": "重症感染症で認めることがある所見を2つ選べ。",
+    "choices": [
+      "意識障害",
+      "血圧低下",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 196,
+    "level": "難問",
+    "category": "感染症救急",
+    "question": "発熱、頻脈、血圧低下、意識障害を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "敗血症性ショック",
+      "気胸",
+      "胃潰瘍",
+      "脳振盪",
+      "尿路結石"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 197,
+    "level": "難問",
+    "category": "アナフィラキシー",
+    "question": "蜂刺傷後に蕁麻疹、喘鳴、血圧低下を認めた。最も疑うべき病態はどれか。",
+    "choices": [
+      "気管支炎",
+      "アナフィラキシーショック",
+      "肺炎",
+      "心不全",
+      "胃炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 198,
+    "level": "難問",
+    "category": "産婦人科救急",
+    "question": "妊婦が突然の下腹部痛と性器出血を訴えている。重症病態として最も優先して考慮すべきものはどれか。",
+    "choices": [
+      "切迫流産",
+      "異所性妊娠破裂",
+      "膀胱炎",
+      "胃炎",
+      "便秘"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P107～109",
+    "reference_topic": "腹痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 199,
+    "level": "難問",
+    "category": "精神科救急",
+    "question": "意識障害を伴う興奮状態の患者に対して最も重要な考え方はどれか。",
+    "choices": [
+      "精神疾患のみを考える",
+      "身体疾患の除外を行う",
+      "説得のみを行う",
+      "搬送を拒否する",
+      "家族対応のみ行う"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 200,
+    "level": "難問",
+    "category": "高齢者救急",
+    "question": "高齢者が軽微な転倒後に頭痛と意識障害を呈している。最も警戒すべき病態はどれか。",
+    "choices": [
+      "慢性硬膜下血腫",
+      "胃潰瘍",
+      "胆石症",
+      "気管支炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 201,
+    "level": "基礎",
+    "category": "症例問題・神経救急",
+    "question": "突然片側の手足が動かなくなった場合、最も疑うべき疾患はどれか。",
+    "choices": [
+      "胃潰瘍",
+      "脳卒中",
+      "肺炎",
+      "腎盂腎炎",
+      "胆石症"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 202,
+    "level": "基礎",
+    "category": "症例問題・循環器救急",
+    "question": "胸痛を主訴とする患者で最も緊急性が高い疾患はどれか。",
+    "choices": [
+      "胃炎",
+      "急性心筋梗塞",
+      "肋間神経痛",
+      "帯状疱疹",
+      "逆流性食道炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 203,
+    "level": "基礎",
+    "category": "症例問題・呼吸器救急",
+    "question": "突然発症した呼吸困難でまず疑うべき疾患はどれか。",
+    "choices": [
+      "気胸",
+      "胃炎",
+      "尿路感染症",
+      "虫垂炎",
+      "白内障"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 204,
+    "level": "基礎",
+    "category": "症例問題・小児救急",
+    "question": "高熱に伴うけいれんで最も多いものはどれか。",
+    "choices": [
+      "髄膜炎",
+      "熱性けいれん",
+      "脳腫瘍",
+      "低血糖",
+      "頭部外傷"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 205,
+    "level": "基礎",
+    "category": "症例問題・消化器救急",
+    "question": "突然の右下腹部痛で最も疑われる疾患はどれか。",
+    "choices": [
+      "急性虫垂炎",
+      "肺炎",
+      "心筋梗塞",
+      "気胸",
+      "脳卒中"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 206,
+    "level": "基礎",
+    "category": "症例問題・中毒",
+    "question": "農薬散布後の意識障害でまず疑うべき中毒はどれか。",
+    "choices": [
+      "アルコール",
+      "有機リン",
+      "アセトアミノフェン",
+      "カフェイン",
+      "ニコチン"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P152～153",
+    "reference_topic": "中毒",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 207,
+    "level": "基礎",
+    "category": "症例問題・感染症",
+    "question": "発熱、咳嗽、呼吸困難を認める患者でまず疑うべき疾患はどれか。",
+    "choices": [
+      "肺炎",
+      "胃炎",
+      "尿路結石",
+      "脳梗塞",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 208,
+    "level": "基礎",
+    "category": "症例問題・CPA",
+    "question": "心肺停止傷病者に対して最初に行うべきものはどれか。",
+    "choices": [
+      "胸骨圧迫",
+      "採血",
+      "血糖測定",
+      "CT",
+      "MRI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 209,
+    "level": "基礎",
+    "category": "症例問題・外傷",
+    "question": "交通事故で意識清明期を認めた場合に疑うべきものはどれか。",
+    "choices": [
+      "脳振盪",
+      "急性硬膜外血腫",
+      "肺炎",
+      "虫垂炎",
+      "胃炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 210,
+    "level": "基礎",
+    "category": "症例問題・解離",
+    "question": "突然の胸背部痛で最も疑うべき疾患はどれか。",
+    "choices": [
+      "胃潰瘍",
+      "急性大動脈解離",
+      "肺炎",
+      "胆石症",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～111",
+    "reference_topic": "胸痛・腰痛・背部痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 211,
+    "level": "標準",
+    "category": "症例問題・神経救急",
+    "question": "構音障害と右片麻痺を認める。疑うべき疾患を2つ選べ。",
+    "choices": [
+      "脳梗塞",
+      "脳出血",
+      "胃炎",
+      "胆石症",
+      "肺炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 212,
+    "level": "標準",
+    "category": "症例問題・循環器救急",
+    "question": "胸痛と冷汗を認める。疑うべき疾患を2つ選べ。",
+    "choices": [
+      "急性心筋梗塞",
+      "急性冠症候群",
+      "胃炎",
+      "虫垂炎",
+      "尿路感染症"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 213,
+    "level": "標準",
+    "category": "症例問題・呼吸器救急",
+    "question": "呼吸困難患者で重症度判断に有用な所見を2つ選べ。",
+    "choices": [
+      "会話状態",
+      "呼吸数",
+      "身長",
+      "視力",
+      "聴力"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 214,
+    "level": "標準",
+    "category": "症例問題・ショック",
+    "question": "ショックを示唆する所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 215,
+    "level": "標準",
+    "category": "症例問題・感染症",
+    "question": "敗血症を疑う所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "意識障害",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 216,
+    "level": "標準",
+    "category": "症例問題・アナフィラキシー",
+    "question": "アナフィラキシーを疑う所見を2つ選べ。",
+    "choices": [
+      "蕁麻疹",
+      "喘鳴",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 217,
+    "level": "標準",
+    "category": "症例問題・消化器救急",
+    "question": "腹膜炎を疑う所見を2つ選べ。",
+    "choices": [
+      "筋性防御",
+      "ブルンベルグ徴候",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 218,
+    "level": "標準",
+    "category": "症例問題・小児救急",
+    "question": "小児気道異物を疑う所見を2つ選べ。",
+    "choices": [
+      "突然の咳嗽",
+      "呼吸困難",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 219,
+    "level": "標準",
+    "category": "症例問題・外傷",
+    "question": "骨盤骨折で観察すべき所見を2つ選べ。",
+    "choices": [
+      "血圧低下",
+      "外尿道口出血",
+      "耳漏",
+      "黄疸",
+      "喘鳴"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 220,
+    "level": "標準",
+    "category": "症例問題・CPA",
+    "question": "質の高いCPRに必要なものを2つ選べ。",
+    "choices": [
+      "十分な深さ",
+      "胸郭完全復元",
+      "頻回中断",
+      "浅い圧迫",
+      "長時間脈拍確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 221,
+    "level": "難問",
+    "category": "症例問題・神経救急",
+    "question": "突然の激しい頭痛、嘔吐、項部硬直を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "緊張型頭痛",
+      "くも膜下出血",
+      "胃炎",
+      "副鼻腔炎",
+      "虫垂炎"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P99～101",
+    "reference_topic": "頭痛・くも膜下出血を疑う症状",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 222,
+    "level": "難問",
+    "category": "症例問題・循環器救急",
+    "question": "胸痛、冷汗、血圧低下を認める患者で最も警戒すべき病態はどれか。",
+    "choices": [
+      "心原性ショック",
+      "胃炎",
+      "肺炎",
+      "胆石症",
+      "尿路感染症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 223,
+    "level": "難問",
+    "category": "症例問題・呼吸器救急",
+    "question": "呼吸困難、頸静脈怒張、片側呼吸音消失を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "気管支炎",
+      "緊張性気胸",
+      "肺炎",
+      "COPD",
+      "心筋梗塞"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 224,
+    "level": "難問",
+    "category": "症例問題・外傷",
+    "question": "交通事故後、骨盤不安定性とショックを認める。最も考えられる病態はどれか。",
+    "choices": [
+      "骨盤骨折による大量出血",
+      "肺炎",
+      "胃炎",
+      "虫垂炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "骨盤骨折",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 225,
+    "level": "難問",
+    "category": "症例問題・CPA",
+    "question": "PEAを認めるCPA患者への対応として最も適切なのはどれか。",
+    "choices": [
+      "除細動を繰り返す",
+      "胸骨圧迫継続と可逆的原因検索",
+      "CPR中止",
+      "搬送のみ実施",
+      "血糖測定のみ実施"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 226,
+    "level": "基礎",
+    "category": "トリアージ",
+    "question": "START法で最初に確認する項目はどれか。",
+    "choices": [
+      "呼吸",
+      "脈拍",
+      "血圧",
+      "体温",
+      "血糖"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 227,
+    "level": "基礎",
+    "category": "多数傷病者事故",
+    "question": "トリアージタグの赤に分類されるのはどれか。",
+    "choices": [
+      "最優先治療群",
+      "待機群",
+      "軽症群",
+      "死亡群",
+      "帰宅群"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 228,
+    "level": "基礎",
+    "category": "現場活動",
+    "question": "ショックの初期徴候として最も認めやすいものはどれか。",
+    "choices": [
+      "頻脈",
+      "徐脈",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 229,
+    "level": "基礎",
+    "category": "現場活動",
+    "question": "重症度判断に最も重要なものはどれか。",
+    "choices": [
+      "バイタルサイン",
+      "身長",
+      "体重",
+      "利き手",
+      "血液型"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 230,
+    "level": "基礎",
+    "category": "現場活動",
+    "question": "意識評価に用いられる指標はどれか。",
+    "choices": [
+      "GCS",
+      "BMI",
+      "CTR",
+      "QTc",
+      "eGFR"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～96",
+    "reference_topic": "意識障害の観察・評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 231,
+    "level": "基礎",
+    "category": "呼吸評価",
+    "question": "成人の正常呼吸数として適切なのはどれか。",
+    "choices": [
+      "2～4回/分",
+      "8～10回/分",
+      "12～20回/分",
+      "30～40回/分",
+      "50～60回/分"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 232,
+    "level": "基礎",
+    "category": "循環評価",
+    "question": "ショック指数（SI）算出に用いるものはどれか。",
+    "choices": [
+      "心拍数と収縮期血圧",
+      "呼吸数と体温",
+      "SpO₂と血圧",
+      "年齢と血圧",
+      "血糖と脈拍"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 233,
+    "level": "基礎",
+    "category": "現場活動",
+    "question": "SpO₂が示すものはどれか。",
+    "choices": [
+      "動脈血酸素飽和度",
+      "呼気二酸化炭素",
+      "血糖値",
+      "心拍出量",
+      "尿量"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～80",
+    "reference_topic": "観察と生理学的評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 234,
+    "level": "基礎",
+    "category": "多数傷病者事故",
+    "question": "トリアージタグ黒に分類されるのはどれか。",
+    "choices": [
+      "軽症",
+      "中等症",
+      "重症",
+      "死亡・救命不能",
+      "帰宅可能"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 235,
+    "level": "基礎",
+    "category": "現場活動",
+    "question": "JCS300はどの状態を示すか。",
+    "choices": [
+      "清明",
+      "呼びかけで開眼",
+      "痛み刺激で開眼",
+      "痛み刺激でも反応なし",
+      "軽度混乱"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～96",
+    "reference_topic": "意識障害の観察・評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 236,
+    "level": "標準",
+    "category": "トリアージ",
+    "question": "START法で赤判定となる条件を2つ選べ。",
+    "choices": [
+      "呼吸なし→気道確保後呼吸再開",
+      "呼吸数30回/分超",
+      "歩行可能",
+      "軽微な擦過傷",
+      "JCS0"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 237,
+    "level": "標準",
+    "category": "多数傷病者事故",
+    "question": "赤タッグ傷病者の特徴を2つ選べ。",
+    "choices": [
+      "生命危機がある",
+      "早期治療が必要",
+      "軽症",
+      "帰宅可能",
+      "死亡確認済み"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 238,
+    "level": "標準",
+    "category": "現場活動",
+    "question": "重症傷病者評価で重要な項目を2つ選べ。",
+    "choices": [
+      "呼吸状態",
+      "循環状態",
+      "身長",
+      "利き手",
+      "職業"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 239,
+    "level": "標準",
+    "category": "現場活動",
+    "question": "ショックを示唆する所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 240,
+    "level": "標準",
+    "category": "呼吸評価",
+    "question": "重症呼吸不全を示唆する所見を2つ選べ。",
+    "choices": [
+      "会話困難",
+      "チアノーゼ",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 241,
+    "level": "標準",
+    "category": "循環評価",
+    "question": "ショック指数上昇で疑うべき病態を2つ選べ。",
+    "choices": [
+      "出血性ショック",
+      "循環不全",
+      "白内障",
+      "胃炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 242,
+    "level": "標準",
+    "category": "現場活動",
+    "question": "GCS評価項目を2つ選べ。",
+    "choices": [
+      "開眼",
+      "言語反応",
+      "血圧",
+      "血糖",
+      "SpO₂"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～96",
+    "reference_topic": "意識障害の観察・評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 243,
+    "level": "標準",
+    "category": "多数傷病者事故",
+    "question": "トリアージ実施の目的を2つ選べ。",
+    "choices": [
+      "限られた医療資源の有効活用",
+      "救命率向上",
+      "診断確定",
+      "入院決定",
+      "保険確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 244,
+    "level": "標準",
+    "category": "現場活動",
+    "question": "重症患者で優先的に観察すべきものを2つ選べ。",
+    "choices": [
+      "意識",
+      "呼吸",
+      "身長",
+      "視力",
+      "聴力"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 245,
+    "level": "標準",
+    "category": "現場活動",
+    "question": "CPAを疑う所見を2つ選べ。",
+    "choices": [
+      "反応なし",
+      "正常な呼吸なし",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 246,
+    "level": "難問",
+    "category": "症例問題・トリアージ",
+    "question": "多数傷病者事故。歩行可能で自力移動できる傷病者のトリアージ区分はどれか。",
+    "choices": [
+      "赤",
+      "黄",
+      "緑",
+      "黒",
+      "白"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 247,
+    "level": "難問",
+    "category": "症例問題・現場活動",
+    "question": "呼吸数34回/分、橈骨動脈触知不能、指示に従えない。START法ではどの区分となるか。",
+    "choices": [
+      "赤",
+      "黄",
+      "緑",
+      "黒",
+      "白"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 248,
+    "level": "難問",
+    "category": "症例問題・ショック",
+    "question": "脈拍120回/分、収縮期血圧90mmHgの場合のショック指数として最も近いものはどれか。",
+    "choices": [
+      "0.5",
+      "0.8",
+      "1.3",
+      "2.5",
+      "3.0"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 249,
+    "level": "難問",
+    "category": "症例問題・現場活動",
+    "question": "意識障害、頻呼吸、冷汗を認める患者で最優先に評価すべきものはどれか。",
+    "choices": [
+      "ABC",
+      "既往歴",
+      "家族歴",
+      "職歴",
+      "学歴"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 250,
+    "level": "難問",
+    "category": "症例問題・多数傷病者事故",
+    "question": "多数傷病者事故現場で最初に行うべき行動として最も適切なのはどれか。",
+    "choices": [
+      "全員の血圧測定",
+      "詳細観察",
+      "現場安全確認",
+      "採血",
+      "病院選定"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 251,
+    "level": "基礎",
+    "category": "災害医療",
+    "question": "DMATの正式名称として正しいものはどれか。",
+    "choices": [
+      "Disaster Medical Assistance Team",
+      "Disaster Management Ambulance Team",
+      "Doctor Medical Aid Team",
+      "Disaster Medical Action Team",
+      "Disaster Management Aid Team"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P229～232",
+    "reference_topic": "災害時の他機関連携・DMAT等",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 252,
+    "level": "基礎",
+    "category": "災害医療",
+    "question": "CSCATTTの「C」が示すものはどれか。",
+    "choices": [
+      "Communication",
+      "Command and Control",
+      "Casualty",
+      "Coordination",
+      "Cooperation"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 253,
+    "level": "基礎",
+    "category": "災害医療",
+    "question": "多数傷病者事故で最も重要なものはどれか。",
+    "choices": [
+      "統制",
+      "詳細診察",
+      "採血",
+      "CT検査",
+      "MRI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 254,
+    "level": "基礎",
+    "category": "安全管理",
+    "question": "活動開始前に最優先で確認すべきものはどれか。",
+    "choices": [
+      "現場安全",
+      "年齢",
+      "既往歴",
+      "家族歴",
+      "血液型"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 255,
+    "level": "基礎",
+    "category": "救急隊活動",
+    "question": "救急活動の基本評価順序として適切なのはどれか。",
+    "choices": [
+      "ABC",
+      "XYZ",
+      "DEF",
+      "GHI",
+      "JKL"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 256,
+    "level": "基礎",
+    "category": "災害医療",
+    "question": "トリアージの目的はどれか。",
+    "choices": [
+      "診断確定",
+      "救命率向上",
+      "入院決定",
+      "手術適応決定",
+      "保険確認"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 257,
+    "level": "基礎",
+    "category": "救急隊活動",
+    "question": "傷病者評価で最も重要なものはどれか。",
+    "choices": [
+      "第一印象",
+      "身長",
+      "体重",
+      "職業",
+      "学歴"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 258,
+    "level": "基礎",
+    "category": "災害医療",
+    "question": "応急救護所の主な目的はどれか。",
+    "choices": [
+      "傷病者集約",
+      "病院経営",
+      "診療報酬請求",
+      "保険確認",
+      "医師免許確認"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 259,
+    "level": "基礎",
+    "category": "安全管理",
+    "question": "二次災害防止で重要なものはどれか。",
+    "choices": [
+      "危険予知",
+      "採血",
+      "診断",
+      "投薬",
+      "手術"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 260,
+    "level": "基礎",
+    "category": "災害医療",
+    "question": "START法で歩行可能な傷病者はどの区分か。",
+    "choices": [
+      "赤",
+      "黄",
+      "緑",
+      "黒",
+      "白"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 261,
+    "level": "標準",
+    "category": "災害医療",
+    "question": "CSCATTTに含まれるものを2つ選べ。",
+    "choices": [
+      "Command and Control",
+      "Safety",
+      "X線検査",
+      "採血",
+      "MRI"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 262,
+    "level": "標準",
+    "category": "災害医療",
+    "question": "DMATの活動目的を2つ選べ。",
+    "choices": [
+      "災害医療支援",
+      "医療提供体制維持",
+      "保険確認",
+      "行政処分",
+      "建築調査"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P229～232",
+    "reference_topic": "災害時の他機関連携・DMAT等",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 263,
+    "level": "標準",
+    "category": "救急隊活動",
+    "question": "第一印象で評価する項目を2つ選べ。",
+    "choices": [
+      "意識状態",
+      "呼吸状態",
+      "身長",
+      "体重",
+      "学歴"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 264,
+    "level": "標準",
+    "category": "安全管理",
+    "question": "現場安全確認に含まれるものを2つ選べ。",
+    "choices": [
+      "火災危険",
+      "交通危険",
+      "病院選定",
+      "保険確認",
+      "診断名決定"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 265,
+    "level": "標準",
+    "category": "災害医療",
+    "question": "応急救護所の役割を2つ選べ。",
+    "choices": [
+      "傷病者集約",
+      "再トリアージ",
+      "建物調査",
+      "保険確認",
+      "車検管理"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 266,
+    "level": "標準",
+    "category": "救急隊活動",
+    "question": "搬送優先度決定に重要な要素を2つ選べ。",
+    "choices": [
+      "重症度",
+      "緊急度",
+      "身長",
+      "学歴",
+      "職歴"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 267,
+    "level": "標準",
+    "category": "災害医療",
+    "question": "多数傷病者事故で優先されるものを2つ選べ。",
+    "choices": [
+      "トリアージ",
+      "指揮命令系統確立",
+      "採血",
+      "CT",
+      "MRI"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 268,
+    "level": "標準",
+    "category": "安全管理",
+    "question": "隊員安全確保のため必要なものを2つ選べ。",
+    "choices": [
+      "PPE着用",
+      "危険予知",
+      "身長測定",
+      "視力検査",
+      "血糖測定"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P163",
+    "reference_topic": "糖尿病・低血糖",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 269,
+    "level": "標準",
+    "category": "救急隊活動",
+    "question": "傷病者搬送先選定で重要な要素を2つ選べ。",
+    "choices": [
+      "病態",
+      "専門医療機関の有無",
+      "傷病者の学歴",
+      "傷病者の職業",
+      "血液型"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 270,
+    "level": "標準",
+    "category": "災害医療",
+    "question": "多数傷病者事故現場で重要な情報を2つ選べ。",
+    "choices": [
+      "傷病者数",
+      "重症者数",
+      "学歴",
+      "職歴",
+      "趣味"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 271,
+    "level": "難問",
+    "category": "症例問題・災害医療",
+    "question": "バス横転事故で傷病者15名。最初に行うべきものはどれか。",
+    "choices": [
+      "全員の詳細観察",
+      "現場安全確認と指揮体制確立",
+      "採血",
+      "CT検査",
+      "搬送のみ"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 272,
+    "level": "難問",
+    "category": "症例問題・災害医療",
+    "question": "多数傷病者事故現場でトリアージ実施後に優先して行うべきものはどれか。",
+    "choices": [
+      "再トリアージを含む傷病者管理",
+      "全員の血糖測定",
+      "MRI撮影",
+      "保険確認",
+      "退院調整"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 273,
+    "level": "難問",
+    "category": "症例問題・安全管理",
+    "question": "高速道路上の事故現場に到着した。最も優先すべき行動はどれか。",
+    "choices": [
+      "血圧測定",
+      "傷病者聴取",
+      "活動区域の安全確保",
+      "採血",
+      "病歴聴取"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 274,
+    "level": "難問",
+    "category": "症例問題・救急隊活動",
+    "question": "呼吸困難患者を搬送する際、搬送先選定で最も重要なものはどれか。",
+    "choices": [
+      "病態に対応できる医療機関",
+      "自宅からの距離",
+      "駐車場の広さ",
+      "建物の新しさ",
+      "ベッド数のみ"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 275,
+    "level": "難問",
+    "category": "症例問題・災害医療",
+    "question": "多数傷病者事故で赤10名、黄15名、緑20名を認めた。現場指揮者として最も優先すべきものはどれか。",
+    "choices": [
+      "赤傷病者への医療資源集中",
+      "緑傷病者の帰宅調整",
+      "事務処理",
+      "保険確認",
+      "事故原因調査"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 276,
+    "level": "基礎",
+    "category": "救急救命士法",
+    "question": "救急救命士が行う処置は何に基づいて実施されるか。",
+    "choices": [
+      "個人判断",
+      "救急救命士法",
+      "民法",
+      "商法",
+      "刑法"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 277,
+    "level": "基礎",
+    "category": "特定行為",
+    "question": "救急救命士が行う特定行為に該当するものはどれか。",
+    "choices": [
+      "血液検査",
+      "気管挿管",
+      "CT撮影",
+      "MRI撮影",
+      "手術"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 278,
+    "level": "基礎",
+    "category": "メディカルコントロール",
+    "question": "メディカルコントロールの目的はどれか。",
+    "choices": [
+      "医療の質向上",
+      "病院経営",
+      "保険確認",
+      "行政処分",
+      "財務管理"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 279,
+    "level": "基礎",
+    "category": "法令",
+    "question": "守秘義務の対象となるものはどれか。",
+    "choices": [
+      "傷病者情報",
+      "天気予報",
+      "道路情報",
+      "車両情報",
+      "建物情報"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 280,
+    "level": "基礎",
+    "category": "医療安全",
+    "question": "インシデントとはどれか。",
+    "choices": [
+      "事故に至らなかった事象",
+      "死亡事故",
+      "火災",
+      "地震",
+      "故障"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 281,
+    "level": "基礎",
+    "category": "医療安全",
+    "question": "ヒヤリ・ハットの目的はどれか。",
+    "choices": [
+      "事故予防",
+      "責任追及",
+      "人事評価",
+      "懲戒処分",
+      "業務削減"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 282,
+    "level": "基礎",
+    "category": "倫理",
+    "question": "インフォームド・コンセントに必要なものはどれか。",
+    "choices": [
+      "十分な説明",
+      "強制",
+      "隠蔽",
+      "威圧",
+      "誘導"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 283,
+    "level": "基礎",
+    "category": "特定行為",
+    "question": "アドレナリン投与の対象となるのはどれか。",
+    "choices": [
+      "CPA",
+      "胃炎",
+      "骨折",
+      "肺炎",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 284,
+    "level": "基礎",
+    "category": "メディカルコントロール",
+    "question": "事後検証の目的はどれか。",
+    "choices": [
+      "活動の質向上",
+      "責任追及のみ",
+      "処分決定",
+      "人事評価",
+      "昇任試験"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 285,
+    "level": "基礎",
+    "category": "法令",
+    "question": "救急救命士が業務上知り得た秘密を漏らしてはならない義務を何というか。",
+    "choices": [
+      "説明義務",
+      "守秘義務",
+      "応召義務",
+      "契約義務",
+      "管理義務"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 286,
+    "level": "標準",
+    "category": "特定行為",
+    "question": "救急救命士の特定行為を2つ選べ。",
+    "choices": [
+      "気管挿管",
+      "アドレナリン投与",
+      "CT撮影",
+      "MRI撮影",
+      "手術"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 287,
+    "level": "標準",
+    "category": "メディカルコントロール",
+    "question": "メディカルコントロールに含まれるものを2つ選べ。",
+    "choices": [
+      "事前教育",
+      "事後検証",
+      "病院建設",
+      "車両整備",
+      "人事評価"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 288,
+    "level": "標準",
+    "category": "医療安全",
+    "question": "医療安全向上のため重要なものを2つ選べ。",
+    "choices": [
+      "インシデント報告",
+      "情報共有",
+      "隠蔽",
+      "責任転嫁",
+      "放置"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 289,
+    "level": "標準",
+    "category": "倫理",
+    "question": "インフォームド・コンセントに必要なものを2つ選べ。",
+    "choices": [
+      "十分な説明",
+      "本人の理解",
+      "強制",
+      "威圧",
+      "隠蔽"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 290,
+    "level": "標準",
+    "category": "法令",
+    "question": "守秘義務違反となる行為を2つ選べ。",
+    "choices": [
+      "SNSへの傷病者情報投稿",
+      "許可のない情報漏えい",
+      "記録作成",
+      "引継ぎ",
+      "活動報告"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 291,
+    "level": "標準",
+    "category": "医療安全",
+    "question": "ヒヤリ・ハット活動の目的を2つ選べ。",
+    "choices": [
+      "事故防止",
+      "安全文化醸成",
+      "処分増加",
+      "人事評価",
+      "責任追及"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 292,
+    "level": "標準",
+    "category": "特定行為",
+    "question": "CPA傷病者に対する処置として適切なものを2つ選べ。",
+    "choices": [
+      "気管挿管",
+      "アドレナリン投与",
+      "CT撮影",
+      "MRI撮影",
+      "内視鏡"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 293,
+    "level": "標準",
+    "category": "メディカルコントロール",
+    "question": "事後検証で評価されるものを2つ選べ。",
+    "choices": [
+      "処置内容",
+      "活動経過",
+      "学歴",
+      "趣味",
+      "血液型"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 294,
+    "level": "標準",
+    "category": "倫理",
+    "question": "医療倫理の基本原則を2つ選べ。",
+    "choices": [
+      "自律尊重",
+      "善行",
+      "隠蔽",
+      "差別",
+      "強制"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 295,
+    "level": "標準",
+    "category": "医療安全",
+    "question": "インシデント報告で重要なものを2つ選べ。",
+    "choices": [
+      "迅速な報告",
+      "再発防止",
+      "隠蔽",
+      "責任転嫁",
+      "放置"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 296,
+    "level": "難問",
+    "category": "症例問題・法令",
+    "question": "CPA患者に対し、救急救命士がアドレナリン投与を行う際に必要なものとして最も適切なのはどれか。",
+    "choices": [
+      "個人判断のみ",
+      "医師の具体的指示",
+      "家族同意のみ",
+      "隊長許可のみ",
+      "警察許可"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 297,
+    "level": "難問",
+    "category": "症例問題・医療安全",
+    "question": "インシデント発生後の対応として最も適切なのはどれか。",
+    "choices": [
+      "隠蔽する",
+      "速やかに報告する",
+      "記録を破棄する",
+      "他人の責任にする",
+      "SNSへ投稿する"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 298,
+    "level": "難問",
+    "category": "症例問題・倫理",
+    "question": "意識清明な成人患者が搬送を拒否している。最も重要な対応はどれか。",
+    "choices": [
+      "強制搬送",
+      "十分な説明と意思確認",
+      "警察へ引き渡し",
+      "無条件搬送",
+      "家族判断のみ"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 299,
+    "level": "難問",
+    "category": "症例問題・メディカルコントロール",
+    "question": "事後検証で活動上の問題点が判明した場合、最も重要な目的はどれか。",
+    "choices": [
+      "個人処分",
+      "再発防止と質向上",
+      "責任追及",
+      "人事評価",
+      "昇任判定"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 300,
+    "level": "難問",
+    "category": "症例問題・医療安全",
+    "question": "ヒヤリ・ハット報告が組織にもたらす最大の効果はどれか。",
+    "choices": [
+      "ミスの隠蔽",
+      "事故の未然防止",
+      "処分増加",
+      "業務削減",
+      "人員削減"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P54・P177～178",
+    "reference_topic": "医の倫理・応急処置総論",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 301,
+    "level": "基礎",
+    "category": "総合症例・神経救急",
+    "question": "突然の構音障害と右片麻痺を認める患者で最も疑うべき疾患はどれか。",
+    "choices": [
+      "脳卒中",
+      "肺炎",
+      "胃潰瘍",
+      "腎盂腎炎",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 302,
+    "level": "基礎",
+    "category": "総合症例・循環器救急",
+    "question": "胸痛と冷汗を認める患者で最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "肺炎",
+      "胃炎",
+      "胆石症",
+      "気管支炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 303,
+    "level": "基礎",
+    "category": "総合症例・呼吸器救急",
+    "question": "突然の呼吸困難と胸痛を認める患者で疑うべき疾患はどれか。",
+    "choices": [
+      "気胸",
+      "胃炎",
+      "虫垂炎",
+      "腎盂腎炎",
+      "結膜炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 304,
+    "level": "基礎",
+    "category": "総合症例・感染症",
+    "question": "発熱、咳嗽、呼吸困難を認める患者で最も疑うべき疾患はどれか。",
+    "choices": [
+      "肺炎",
+      "胆石症",
+      "脳卒中",
+      "骨折",
+      "胃炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 305,
+    "level": "基礎",
+    "category": "総合症例・消化器救急",
+    "question": "右下腹部痛を認める患者で最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性虫垂炎",
+      "心筋梗塞",
+      "気胸",
+      "脳卒中",
+      "肺炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 306,
+    "level": "基礎",
+    "category": "総合症例・ショック",
+    "question": "冷汗と頻脈を認める患者でまず考えるべき病態はどれか。",
+    "choices": [
+      "ショック",
+      "胃炎",
+      "副鼻腔炎",
+      "白内障",
+      "外耳炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 307,
+    "level": "基礎",
+    "category": "総合症例・CPA",
+    "question": "反応なく正常な呼吸もない患者で最初に行うべきものはどれか。",
+    "choices": [
+      "胸骨圧迫",
+      "採血",
+      "尿検査",
+      "CT",
+      "MRI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 308,
+    "level": "基礎",
+    "category": "総合症例・小児救急",
+    "question": "幼児が突然咳き込み呼吸困難となった。最も疑うべきものはどれか。",
+    "choices": [
+      "気道異物",
+      "胃炎",
+      "肺炎",
+      "虫垂炎",
+      "糖尿病"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P157",
+    "reference_topic": "小児の呼吸器疾患",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 309,
+    "level": "基礎",
+    "category": "総合症例・外傷",
+    "question": "交通事故後に意識清明期を認める患者で疑うべき病態はどれか。",
+    "choices": [
+      "急性硬膜外血腫",
+      "肺炎",
+      "胃炎",
+      "胆石症",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 310,
+    "level": "基礎",
+    "category": "総合症例・解離",
+    "question": "突然発症の激しい胸背部痛で疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "肺炎",
+      "胃潰瘍",
+      "虫垂炎",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～111",
+    "reference_topic": "胸痛・腰痛・背部痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 311,
+    "level": "標準",
+    "category": "総合症例・神経救急",
+    "question": "脳卒中を疑う症状を2つ選べ。",
+    "choices": [
+      "片麻痺",
+      "構音障害",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 312,
+    "level": "標準",
+    "category": "総合症例・循環器救急",
+    "question": "急性冠症候群を疑う所見を2つ選べ。",
+    "choices": [
+      "胸痛",
+      "冷汗",
+      "耳漏",
+      "血尿",
+      "黄疸"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 313,
+    "level": "標準",
+    "category": "総合症例・呼吸器救急",
+    "question": "重症呼吸不全を示唆する所見を2つ選べ。",
+    "choices": [
+      "会話困難",
+      "チアノーゼ",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 314,
+    "level": "標準",
+    "category": "総合症例・感染症",
+    "question": "敗血症を疑う所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "意識障害",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 315,
+    "level": "標準",
+    "category": "総合症例・アナフィラキシー",
+    "question": "アナフィラキシーを疑う所見を2つ選べ。",
+    "choices": [
+      "蕁麻疹",
+      "喘鳴",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 316,
+    "level": "標準",
+    "category": "総合症例・ショック",
+    "question": "ショックを示唆する所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 317,
+    "level": "標準",
+    "category": "総合症例・消化器救急",
+    "question": "腹膜刺激症状を2つ選べ。",
+    "choices": [
+      "筋性防御",
+      "ブルンベルグ徴候",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 318,
+    "level": "標準",
+    "category": "総合症例・小児救急",
+    "question": "重症クループ症候群で認める所見を2つ選べ。",
+    "choices": [
+      "吸気性喘鳴",
+      "呼吸困難",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 319,
+    "level": "標準",
+    "category": "総合症例・CPA",
+    "question": "質の高い胸骨圧迫の条件を2つ選べ。",
+    "choices": [
+      "十分な深さ",
+      "胸郭完全復元",
+      "頻回中断",
+      "浅い圧迫",
+      "長時間脈拍確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 320,
+    "level": "標準",
+    "category": "総合症例・外傷",
+    "question": "骨盤骨折を疑う所見を2つ選べ。",
+    "choices": [
+      "骨盤部疼痛",
+      "ショック徴候",
+      "黄疸",
+      "耳漏",
+      "喘鳴"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 321,
+    "level": "難問",
+    "category": "総合症例・神経救急",
+    "question": "突然の激しい頭痛、嘔吐、項部硬直を認める患者で最も疑うべき疾患はどれか。",
+    "choices": [
+      "くも膜下出血",
+      "胃炎",
+      "肺炎",
+      "胆石症",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P99～101",
+    "reference_topic": "頭痛・くも膜下出血を疑う症状",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 322,
+    "level": "難問",
+    "category": "総合症例・循環器救急",
+    "question": "胸痛、冷汗、血圧低下を認める患者で最も考えられる病態はどれか。",
+    "choices": [
+      "心原性ショック",
+      "胃炎",
+      "肺炎",
+      "虫垂炎",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 323,
+    "level": "難問",
+    "category": "総合症例・呼吸器救急",
+    "question": "呼吸困難、頸静脈怒張、片側呼吸音消失を認める患者で最も疑うべき病態はどれか。",
+    "choices": [
+      "緊張性気胸",
+      "肺炎",
+      "胃炎",
+      "COPD安定期",
+      "気管支炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 324,
+    "level": "難問",
+    "category": "総合症例・ショック",
+    "question": "脈拍130回/分、収縮期血圧80mmHg、冷汗著明である。最も考えるべき病態はどれか。",
+    "choices": [
+      "循環不全を伴うショック",
+      "胃炎",
+      "白内障",
+      "中耳炎",
+      "便秘"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 325,
+    "level": "難問",
+    "category": "総合症例・CPA",
+    "question": "CPA患者でPEAを認めた。最も適切な対応はどれか。",
+    "choices": [
+      "除細動を反復する",
+      "胸骨圧迫継続と可逆的原因検索",
+      "CPR中止",
+      "病歴聴取のみ",
+      "血糖測定のみ"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 326,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "突然発症の胸背部痛で最も警戒すべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "胃炎",
+      "肺炎",
+      "胆石症",
+      "虫垂炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～111",
+    "reference_topic": "胸痛・腰痛・背部痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 327,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "冷汗を伴う胸痛で最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "胃炎",
+      "肋間神経痛",
+      "帯状疱疹",
+      "肺炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 328,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "突然の片麻痺でまず疑うべき疾患はどれか。",
+    "choices": [
+      "脳卒中",
+      "胃炎",
+      "気胸",
+      "胆石症",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 329,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "意識障害患者でまず確認すべき検査はどれか。",
+    "choices": [
+      "血糖測定",
+      "尿検査",
+      "聴力検査",
+      "視力検査",
+      "胃カメラ"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P163",
+    "reference_topic": "糖尿病・低血糖",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 330,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "発熱と悪寒戦慄を認める患者でまず疑うべき病態はどれか。",
+    "choices": [
+      "重症感染症",
+      "骨折",
+      "白内障",
+      "胃炎",
+      "花粉症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P107～109",
+    "reference_topic": "腹痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 331,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "喘鳴を認める患者で最も考えやすい疾患はどれか。",
+    "choices": [
+      "気管支喘息",
+      "胃炎",
+      "腎結石",
+      "脳梗塞",
+      "骨折"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 332,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "起坐呼吸を認める患者で最も考えやすい病態はどれか。",
+    "choices": [
+      "急性心不全",
+      "虫垂炎",
+      "胃炎",
+      "中耳炎",
+      "腎盂腎炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90・P103～107",
+    "reference_topic": "呼吸困難／胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 333,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "蕁麻疹と呼吸困難を認める患者で疑うべき病態はどれか。",
+    "choices": [
+      "アナフィラキシー",
+      "胃炎",
+      "脳卒中",
+      "骨折",
+      "肺炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 334,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "高熱を伴う項部硬直で疑うべき疾患はどれか。",
+    "choices": [
+      "髄膜炎",
+      "胃炎",
+      "胆石症",
+      "骨折",
+      "気胸"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 335,
+    "level": "基礎",
+    "category": "鑑別診断",
+    "question": "高齢者の転倒後に遅れて意識障害が出現した場合、最も疑うべき疾患はどれか。",
+    "choices": [
+      "慢性硬膜下血腫",
+      "胃炎",
+      "肺炎",
+      "胆石症",
+      "虫垂炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～123",
+    "reference_topic": "頭部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 336,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "急性大動脈解離を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸背部痛",
+      "血圧左右差",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 337,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "急性心筋梗塞を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸痛",
+      "冷汗",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 338,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "脳卒中を示唆する所見を2つ選べ。",
+    "choices": [
+      "片麻痺",
+      "構音障害",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 339,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "低血糖を示唆する所見を2つ選べ。",
+    "choices": [
+      "発汗",
+      "意識障害",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 340,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "敗血症を示唆する所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "意識障害",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 341,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "アナフィラキシーを示唆する所見を2つ選べ。",
+    "choices": [
+      "蕁麻疹",
+      "血圧低下",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 342,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "急性心不全を示唆する所見を2つ選べ。",
+    "choices": [
+      "起坐呼吸",
+      "湿性ラ音",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 343,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "重症喘息発作を示唆する所見を2つ選べ。",
+    "choices": [
+      "会話困難",
+      "呼気延長",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 344,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "髄膜炎を示唆する所見を2つ選べ。",
+    "choices": [
+      "項部硬直",
+      "発熱",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 345,
+    "level": "標準",
+    "category": "鑑別診断",
+    "question": "慢性硬膜下血腫を示唆する所見を2つ選べ。",
+    "choices": [
+      "高齢者",
+      "転倒歴",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 346,
+    "level": "難問",
+    "category": "症例問題・鑑別診断",
+    "question": "胸痛患者。胸骨後部圧迫感、冷汗を認めるが、胸背部への放散痛や血圧左右差は認めない。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "急性大動脈解離",
+      "気胸",
+      "肺炎",
+      "胃潰瘍"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 347,
+    "level": "難問",
+    "category": "症例問題・鑑別診断",
+    "question": "意識障害患者。JCS200、血糖32mg/dL。最も考えられる病態はどれか。",
+    "choices": [
+      "低血糖",
+      "脳腫瘍",
+      "髄膜炎",
+      "肺炎",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～96",
+    "reference_topic": "意識障害の観察・評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 348,
+    "level": "難問",
+    "category": "症例問題・鑑別診断",
+    "question": "発熱39.5℃、頻脈、血圧80/40mmHg、意識障害を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "敗血症性ショック",
+      "気胸",
+      "胃炎",
+      "尿路結石",
+      "骨折"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 349,
+    "level": "難問",
+    "category": "症例問題・鑑別診断",
+    "question": "蕁麻疹、喘鳴、血圧低下を認める患者で最も優先して考えるべき病態はどれか。",
+    "choices": [
+      "アナフィラキシーショック",
+      "気管支炎",
+      "肺炎",
+      "胃炎",
+      "心不全"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 350,
+    "level": "難問",
+    "category": "症例問題・鑑別診断",
+    "question": "呼吸困難患者。起坐呼吸、湿性ラ音を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "急性心不全",
+      "気管支炎",
+      "胃炎",
+      "胆石症",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P90",
+    "reference_topic": "呼吸困難",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 351,
+    "level": "基礎",
+    "category": "心電図・不整脈",
+    "question": "心室細動（VF）の特徴として正しいものはどれか。",
+    "choices": [
+      "規則正しい波形",
+      "無秩序な電気活動",
+      "P波のみ消失",
+      "洞調律",
+      "徐脈"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 352,
+    "level": "基礎",
+    "category": "心電図・不整脈",
+    "question": "除細動適応となる不整脈はどれか。",
+    "choices": [
+      "心静止",
+      "PEA",
+      "心室細動",
+      "洞性徐脈",
+      "房室ブロック"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 353,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "急性心筋梗塞で認めやすい症状はどれか。",
+    "choices": [
+      "胸痛",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 354,
+    "level": "基礎",
+    "category": "循環器救急",
+    "question": "心不全で認めやすい症状はどれか。",
+    "choices": [
+      "起坐呼吸",
+      "血尿",
+      "耳漏",
+      "黄疸",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 355,
+    "level": "基礎",
+    "category": "総合症例",
+    "question": "ショック状態で最も早期に出現しやすい徴候はどれか。",
+    "choices": [
+      "頻脈",
+      "徐脈",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 356,
+    "level": "基礎",
+    "category": "搬送判断",
+    "question": "脳卒中疑い患者で重要なのはどれか。",
+    "choices": [
+      "発症時刻確認",
+      "身長測定",
+      "聴力確認",
+      "視力検査",
+      "利き手確認"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 357,
+    "level": "基礎",
+    "category": "搬送判断",
+    "question": "急性冠症候群疑い患者で重要なのはどれか。",
+    "choices": [
+      "早期搬送",
+      "視力測定",
+      "聴力測定",
+      "尿検査",
+      "身長測定"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 358,
+    "level": "基礎",
+    "category": "現場活動",
+    "question": "CPA患者で最も重要な処置はどれか。",
+    "choices": [
+      "胸骨圧迫",
+      "採血",
+      "X線",
+      "CT",
+      "MRI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 359,
+    "level": "基礎",
+    "category": "神経救急",
+    "question": "脳卒中評価で広く用いられる評価法はどれか。",
+    "choices": [
+      "FAST",
+      "BMI",
+      "APGAR",
+      "RTS",
+      "ISS"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 360,
+    "level": "基礎",
+    "category": "呼吸器救急",
+    "question": "重症喘息発作で認めることが多い所見はどれか。",
+    "choices": [
+      "会話困難",
+      "黄疸",
+      "耳漏",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 361,
+    "level": "標準",
+    "category": "心電図・不整脈",
+    "question": "除細動適応となるリズムを2つ選べ。",
+    "choices": [
+      "心室細動",
+      "無脈性心室頻拍",
+      "PEA",
+      "心静止",
+      "洞性徐脈"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 362,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "急性心筋梗塞を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸痛",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 363,
+    "level": "標準",
+    "category": "循環器救急",
+    "question": "急性心不全を示唆する所見を2つ選べ。",
+    "choices": [
+      "起坐呼吸",
+      "湿性ラ音",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 364,
+    "level": "標準",
+    "category": "ショック",
+    "question": "ショック状態で認めやすい所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 365,
+    "level": "標準",
+    "category": "神経救急",
+    "question": "脳卒中を疑う所見を2つ選べ。",
+    "choices": [
+      "片麻痺",
+      "構音障害",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 366,
+    "level": "標準",
+    "category": "呼吸器救急",
+    "question": "重症喘息発作を示唆する所見を2つ選べ。",
+    "choices": [
+      "会話困難",
+      "呼気延長",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 367,
+    "level": "標準",
+    "category": "搬送判断",
+    "question": "脳卒中疑い患者で病院選定時に重要な情報を2つ選べ。",
+    "choices": [
+      "発症時刻",
+      "神経症状",
+      "身長",
+      "体重",
+      "血液型"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 368,
+    "level": "標準",
+    "category": "搬送判断",
+    "question": "急性冠症候群疑い患者で重要な情報を2つ選べ。",
+    "choices": [
+      "胸痛の性状",
+      "発症時刻",
+      "職業",
+      "学歴",
+      "利き手"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 369,
+    "level": "標準",
+    "category": "現場活動",
+    "question": "CPA患者における質の高いCPRの条件を2つ選べ。",
+    "choices": [
+      "十分な深さ",
+      "胸郭完全復元",
+      "頻回中断",
+      "浅い圧迫",
+      "長時間脈拍確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 370,
+    "level": "標準",
+    "category": "総合症例",
+    "question": "重症患者評価で優先すべき項目を2つ選べ。",
+    "choices": [
+      "呼吸",
+      "循環",
+      "学歴",
+      "趣味",
+      "血液型"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 371,
+    "level": "難問",
+    "category": "症例問題・循環器救急",
+    "question": "胸痛患者。胸骨後部圧迫感、冷汗を認める。12誘導心電図でST上昇を認めた。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "急性胃炎",
+      "肺炎",
+      "気胸",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 372,
+    "level": "難問",
+    "category": "症例問題・神経救急",
+    "question": "右片麻痺、構音障害を認める患者。発症30分である。最も重要な情報はどれか。",
+    "choices": [
+      "正確な発症時刻",
+      "学歴",
+      "職業",
+      "身長",
+      "利き手"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 373,
+    "level": "難問",
+    "category": "症例問題・呼吸器救急",
+    "question": "喘息患者。会話困難、呼吸数35回/分、SpO₂88％を認める。重症度として最も適切なのはどれか。",
+    "choices": [
+      "軽症",
+      "中等症",
+      "重症",
+      "無症状",
+      "安定"
+    ],
+    "answer": [
+      3
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～80",
+    "reference_topic": "観察と生理学的評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 374,
+    "level": "難問",
+    "category": "症例問題・ショック",
+    "question": "脈拍140回/分、血圧70/40mmHg、冷汗著明。ショック指数として最も近いものはどれか。",
+    "choices": [
+      "0.5",
+      "0.8",
+      "1.0",
+      "2.0",
+      "3.5"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 375,
+    "level": "難問",
+    "category": "症例問題・CPA",
+    "question": "CPA患者。VFを認めた。最優先の対応として適切なのはどれか。",
+    "choices": [
+      "血糖測定",
+      "除細動",
+      "採血",
+      "尿検査",
+      "病歴聴取"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 376,
+    "level": "基礎",
+    "category": "CPA・可逆的原因",
+    "question": "PEAの原因検索で用いられる概念はどれか。",
+    "choices": [
+      "FAST",
+      "H's and T's",
+      "START",
+      "AVPU",
+      "SAMPLE"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 377,
+    "level": "基礎",
+    "category": "CPA・可逆的原因",
+    "question": "H's and T'sに含まれるものはどれか。",
+    "choices": [
+      "低酸素",
+      "肺炎",
+      "胃炎",
+      "虫垂炎",
+      "白内障"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P88～89・P126",
+    "reference_topic": "心肺停止の分類・可逆的原因",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 378,
+    "level": "基礎",
+    "category": "CPA・可逆的原因",
+    "question": "T'sに含まれるものはどれか。",
+    "choices": [
+      "緊張性気胸",
+      "肺炎",
+      "脳梗塞",
+      "胃潰瘍",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 379,
+    "level": "基礎",
+    "category": "ROSC後管理",
+    "question": "ROSC後に最も重要な管理項目はどれか。",
+    "choices": [
+      "酸素化",
+      "身長",
+      "体重",
+      "学歴",
+      "視力"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 380,
+    "level": "基礎",
+    "category": "外傷評価",
+    "question": "外傷患者評価の基本はどれか。",
+    "choices": [
+      "ABCDE",
+      "FAST",
+      "SAMPLE",
+      "OPQRST",
+      "JCS"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～96",
+    "reference_topic": "意識障害の観察・評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 381,
+    "level": "基礎",
+    "category": "外傷評価",
+    "question": "多発外傷患者で最優先となるものはどれか。",
+    "choices": [
+      "生命危機病態の評価",
+      "骨折詳細確認",
+      "既往歴確認",
+      "保険確認",
+      "家族連絡"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～133",
+    "reference_topic": "外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 382,
+    "level": "基礎",
+    "category": "MCI",
+    "question": "多数傷病者事故で重要なのはどれか。",
+    "choices": [
+      "トリアージ",
+      "詳細診察",
+      "採血",
+      "CT",
+      "MRI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 383,
+    "level": "基礎",
+    "category": "救急救命士法",
+    "question": "救急救命士が特定行為を行う際に必要となるものはどれか。",
+    "choices": [
+      "医師の指示",
+      "家族の許可のみ",
+      "警察の許可",
+      "市長の許可",
+      "上司の許可"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 384,
+    "level": "基礎",
+    "category": "メディカルコントロール",
+    "question": "オンラインMCの目的はどれか。",
+    "choices": [
+      "医学的支援",
+      "人事評価",
+      "財務管理",
+      "車両管理",
+      "物品購入"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 385,
+    "level": "基礎",
+    "category": "総合症例",
+    "question": "突然の胸痛と背部痛を認める患者でまず疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "胃炎",
+      "肺炎",
+      "胆石症",
+      "虫垂炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 386,
+    "level": "標準",
+    "category": "CPA・可逆的原因",
+    "question": "H's and T'sに含まれるものを2つ選べ。",
+    "choices": [
+      "低酸素",
+      "緊張性気胸",
+      "肺炎",
+      "胃炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 387,
+    "level": "標準",
+    "category": "ROSC後管理",
+    "question": "ROSC後に管理すべき項目を2つ選べ。",
+    "choices": [
+      "酸素化",
+      "血圧",
+      "身長",
+      "学歴",
+      "視力"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 388,
+    "level": "標準",
+    "category": "外傷評価",
+    "question": "ABCDE評価に含まれるものを2つ選べ。",
+    "choices": [
+      "気道",
+      "呼吸",
+      "身長",
+      "学歴",
+      "趣味"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P177～178",
+    "reference_topic": "応急処置総論・初期対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 389,
+    "level": "標準",
+    "category": "外傷評価",
+    "question": "生命危機病態を示唆する所見を2つ選べ。",
+    "choices": [
+      "気道閉塞",
+      "緊張性気胸",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 390,
+    "level": "標準",
+    "category": "MCI",
+    "question": "多数傷病者事故で重要な活動を2つ選べ。",
+    "choices": [
+      "トリアージ",
+      "指揮命令系統確立",
+      "MRI",
+      "採血",
+      "保険確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 391,
+    "level": "標準",
+    "category": "救急救命士法",
+    "question": "救急救命士の特定行為を2つ選べ。",
+    "choices": [
+      "気管挿管",
+      "アドレナリン投与",
+      "MRI",
+      "CT",
+      "手術"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 392,
+    "level": "標準",
+    "category": "メディカルコントロール",
+    "question": "MCに含まれるものを2つ選べ。",
+    "choices": [
+      "事前教育",
+      "事後検証",
+      "車両整備",
+      "人事評価",
+      "予算管理"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 393,
+    "level": "標準",
+    "category": "総合症例",
+    "question": "急性大動脈解離を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸背部痛",
+      "血圧左右差",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 394,
+    "level": "標準",
+    "category": "総合症例",
+    "question": "急性心筋梗塞を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸痛",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 395,
+    "level": "標準",
+    "category": "総合症例",
+    "question": "重症脳卒中を示唆する所見を2つ選べ。",
+    "choices": [
+      "片麻痺",
+      "構音障害",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 396,
+    "level": "難問",
+    "category": "症例問題・CPA",
+    "question": "CPA患者。PEAを認める。除細動適応はなく、次に重要な対応はどれか。",
+    "choices": [
+      "CPR継続と可逆的原因検索",
+      "除細動反復",
+      "CPR中止",
+      "採血",
+      "搬送のみ"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 397,
+    "level": "難問",
+    "category": "症例問題・ROSC後管理",
+    "question": "ROSC後患者。SpO₂85%、血圧70/40mmHgである。最も優先すべき管理はどれか。",
+    "choices": [
+      "呼吸・循環管理",
+      "学歴確認",
+      "家族歴確認",
+      "身長測定",
+      "視力確認"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～80",
+    "reference_topic": "観察と生理学的評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 398,
+    "level": "難問",
+    "category": "症例問題・外傷評価",
+    "question": "交通事故患者。呼吸音減弱、頸静脈怒張、血圧低下を認める。最も疑うべき病態はどれか。",
+    "choices": [
+      "緊張性気胸",
+      "胃炎",
+      "肺炎",
+      "脳梗塞",
+      "虫垂炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 399,
+    "level": "難問",
+    "category": "症例問題・MCI",
+    "question": "多数傷病者事故。傷病者20名。最初に実施すべきものはどれか。",
+    "choices": [
+      "トリアージ",
+      "詳細診察",
+      "採血",
+      "CT",
+      "MRI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 400,
+    "level": "難問",
+    "category": "症例問題・総合鑑別",
+    "question": "突然の胸背部痛、血圧左右差、意識障害を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "急性胃炎",
+      "肺炎",
+      "胆石症",
+      "尿路結石"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～111",
+    "reference_topic": "胸痛・腰痛・背部痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 401,
+    "level": "基礎",
+    "category": "応用症例・循環器救急",
+    "question": "急性大動脈解離で認めることがある症状はどれか。",
+    "choices": [
+      "移動痛",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 402,
+    "level": "基礎",
+    "category": "応用症例・循環器救急",
+    "question": "急性心筋梗塞で特徴的な症状はどれか。",
+    "choices": [
+      "冷汗",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 403,
+    "level": "基礎",
+    "category": "応用症例・神経救急",
+    "question": "脳卒中を疑う患者で確認すべき重要事項はどれか。",
+    "choices": [
+      "発症時刻",
+      "身長",
+      "体重",
+      "利き足",
+      "血液型"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 404,
+    "level": "基礎",
+    "category": "応用症例・CPA",
+    "question": "ROSCの意味として正しいものはどれか。",
+    "choices": [
+      "呼吸停止",
+      "自発循環再開",
+      "心停止確認",
+      "AED解析",
+      "気道閉塞"
+    ],
+    "answer": [
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 405,
+    "level": "基礎",
+    "category": "応用症例・ショック",
+    "question": "ショック指数が高値となる病態はどれか。",
+    "choices": [
+      "循環不全",
+      "胃炎",
+      "副鼻腔炎",
+      "結膜炎",
+      "中耳炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 406,
+    "level": "基礎",
+    "category": "応用症例・呼吸器救急",
+    "question": "緊張性気胸で特徴的な所見はどれか。",
+    "choices": [
+      "頸静脈怒張",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 407,
+    "level": "基礎",
+    "category": "応用症例・外傷",
+    "question": "骨盤骨折で大量出血が起こりやすい部位はどれか。",
+    "choices": [
+      "後腹膜腔",
+      "胸腔",
+      "心嚢",
+      "頭蓋内",
+      "関節腔"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P132",
+    "reference_topic": "骨盤骨折",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 408,
+    "level": "基礎",
+    "category": "応用症例・感染症",
+    "question": "敗血症で認めやすい循環所見はどれか。",
+    "choices": [
+      "頻脈",
+      "徐脈",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 409,
+    "level": "基礎",
+    "category": "応用症例・中毒",
+    "question": "有機リン中毒で特徴的な所見はどれか。",
+    "choices": [
+      "縮瞳",
+      "散瞳",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 410,
+    "level": "基礎",
+    "category": "応用症例・小児救急",
+    "question": "クループ症候群で特徴的な咳嗽はどれか。",
+    "choices": [
+      "犬吠様咳嗽",
+      "湿性咳嗽",
+      "血痰",
+      "無咳嗽",
+      "発作性咳嗽"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P157～166",
+    "reference_topic": "小児救急",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 411,
+    "level": "標準",
+    "category": "応用症例・循環器救急",
+    "question": "急性大動脈解離を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸背部痛",
+      "血圧左右差",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 412,
+    "level": "標準",
+    "category": "応用症例・循環器救急",
+    "question": "急性心筋梗塞を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸部圧迫感",
+      "冷汗",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 413,
+    "level": "標準",
+    "category": "応用症例・神経救急",
+    "question": "脳卒中を示唆する所見を2つ選べ。",
+    "choices": [
+      "構音障害",
+      "片麻痺",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 414,
+    "level": "標準",
+    "category": "応用症例・CPA",
+    "question": "ROSC後管理で重要な項目を2つ選べ。",
+    "choices": [
+      "酸素化",
+      "血圧管理",
+      "身長測定",
+      "視力測定",
+      "聴力測定"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 415,
+    "level": "標準",
+    "category": "応用症例・ショック",
+    "question": "ショックを示唆する所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 416,
+    "level": "標準",
+    "category": "応用症例・呼吸器救急",
+    "question": "緊張性気胸を示唆する所見を2つ選べ。",
+    "choices": [
+      "頸静脈怒張",
+      "呼吸音減弱",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 417,
+    "level": "標準",
+    "category": "応用症例・外傷",
+    "question": "骨盤骨折で認めやすい所見を2つ選べ。",
+    "choices": [
+      "ショック徴候",
+      "外尿道口出血",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 418,
+    "level": "標準",
+    "category": "応用症例・感染症",
+    "question": "敗血症を示唆する所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "意識障害",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 419,
+    "level": "標準",
+    "category": "応用症例・中毒",
+    "question": "有機リン中毒で認める所見を2つ選べ。",
+    "choices": [
+      "縮瞳",
+      "流涎",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 420,
+    "level": "標準",
+    "category": "応用症例・小児救急",
+    "question": "重症クループ症候群を示唆する所見を2つ選べ。",
+    "choices": [
+      "吸気性喘鳴",
+      "呼吸困難",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 421,
+    "level": "難問",
+    "category": "症例問題・鑑別診断",
+    "question": "胸痛患者。胸背部への放散痛と血圧左右差を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "急性心筋梗塞",
+      "肺炎",
+      "胃潰瘍",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 422,
+    "level": "難問",
+    "category": "症例問題・神経救急",
+    "question": "右片麻痺と構音障害を認める患者。血糖値は28mg/dLであった。まず考えるべき病態はどれか。",
+    "choices": [
+      "低血糖",
+      "脳腫瘍",
+      "肺炎",
+      "胆石症",
+      "気胸"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 423,
+    "level": "難問",
+    "category": "症例問題・CPA",
+    "question": "PEA患者に対する可逆的原因検索で優先度が高いものを2つ選べ。",
+    "choices": [
+      "低酸素",
+      "緊張性気胸",
+      "白内障",
+      "胃炎",
+      "虫垂炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 424,
+    "level": "難問",
+    "category": "症例問題・外傷",
+    "question": "交通事故患者。呼吸音減弱、頸静脈怒張、血圧低下を認める。最も優先して対処すべき病態はどれか。",
+    "choices": [
+      "緊張性気胸",
+      "肺炎",
+      "胃炎",
+      "胆石症",
+      "尿路感染症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 425,
+    "level": "難問",
+    "category": "症例問題・総合判断",
+    "question": "発熱39℃、頻脈130回/分、血圧80/50mmHg、意識障害を認める。最も考えられる病態はどれか。",
+    "choices": [
+      "敗血症性ショック",
+      "気胸",
+      "胃炎",
+      "骨折",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 426,
+    "level": "基礎",
+    "category": "模試レベル・CPA",
+    "question": "CPA患者で胸骨圧迫を中断する時間はどのようにすべきか。",
+    "choices": [
+      "最小限にする",
+      "30秒ごとに停止する",
+      "1分ごとに停止する",
+      "2分ごとに30秒停止する",
+      "制限はない"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 427,
+    "level": "基礎",
+    "category": "模試レベル・循環器救急",
+    "question": "急性大動脈解離でみられることがある神経症状はどれか。",
+    "choices": [
+      "片麻痺",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "難聴"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 428,
+    "level": "基礎",
+    "category": "模試レベル・呼吸器救急",
+    "question": "肺塞栓症で特徴的な症状はどれか。",
+    "choices": [
+      "突然の呼吸困難",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 429,
+    "level": "基礎",
+    "category": "模試レベル・神経救急",
+    "question": "脳卒中患者で病院選定に重要な情報はどれか。",
+    "choices": [
+      "発症時刻",
+      "身長",
+      "血液型",
+      "利き手",
+      "職業"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 430,
+    "level": "基礎",
+    "category": "模試レベル・外傷",
+    "question": "外傷初期評価で最優先となるものはどれか。",
+    "choices": [
+      "気道評価",
+      "骨折評価",
+      "既往歴確認",
+      "家族歴確認",
+      "保険確認"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P122～133",
+    "reference_topic": "外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 431,
+    "level": "基礎",
+    "category": "模試レベル・ショック",
+    "question": "ショック指数1以上で疑うべき病態はどれか。",
+    "choices": [
+      "循環不全",
+      "胃炎",
+      "副鼻腔炎",
+      "結膜炎",
+      "外耳炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 432,
+    "level": "基礎",
+    "category": "模試レベル・MCI",
+    "question": "多数傷病者事故で最優先されるものはどれか。",
+    "choices": [
+      "最大多数の最大幸福",
+      "詳細診察",
+      "採血",
+      "CT撮影",
+      "MRI撮影"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 433,
+    "level": "基礎",
+    "category": "模試レベル・MC",
+    "question": "オンラインMCの目的はどれか。",
+    "choices": [
+      "医学的助言",
+      "人事評価",
+      "財務管理",
+      "車両管理",
+      "資機材管理"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 434,
+    "level": "基礎",
+    "category": "模試レベル・法令",
+    "question": "救急救命士が守るべき義務はどれか。",
+    "choices": [
+      "守秘義務",
+      "納税義務",
+      "選挙義務",
+      "兵役義務",
+      "登記義務"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 435,
+    "level": "基礎",
+    "category": "模試レベル・感染症",
+    "question": "敗血症患者で認めやすい所見はどれか。",
+    "choices": [
+      "意識障害",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 436,
+    "level": "標準",
+    "category": "模試レベル・CPA",
+    "question": "質の高いCPRの条件を2つ選べ。",
+    "choices": [
+      "十分な圧迫深度",
+      "胸郭完全復元",
+      "長時間中断",
+      "浅い圧迫",
+      "頻回停止"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P189～194",
+    "reference_topic": "胸骨圧迫・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 437,
+    "level": "標準",
+    "category": "模試レベル・循環器救急",
+    "question": "急性大動脈解離を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸背部痛",
+      "血圧左右差",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 438,
+    "level": "標準",
+    "category": "模試レベル・呼吸器救急",
+    "question": "肺塞栓症を示唆する所見を2つ選べ。",
+    "choices": [
+      "突然の呼吸困難",
+      "胸痛",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 439,
+    "level": "標準",
+    "category": "模試レベル・神経救急",
+    "question": "脳卒中を示唆する所見を2つ選べ。",
+    "choices": [
+      "片麻痺",
+      "構音障害",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 440,
+    "level": "標準",
+    "category": "模試レベル・外傷",
+    "question": "緊張性気胸を示唆する所見を2つ選べ。",
+    "choices": [
+      "頸静脈怒張",
+      "呼吸音減弱",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 441,
+    "level": "標準",
+    "category": "模試レベル・ショック",
+    "question": "出血性ショックを疑う所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "耳漏",
+      "黄疸",
+      "鼻出血"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 442,
+    "level": "標準",
+    "category": "模試レベル・MCI",
+    "question": "多数傷病者事故で重要な活動を2つ選べ。",
+    "choices": [
+      "トリアージ",
+      "指揮体制確立",
+      "MRI",
+      "採血",
+      "保険確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 443,
+    "level": "標準",
+    "category": "模試レベル・MC",
+    "question": "メディカルコントロールに含まれるものを2つ選べ。",
+    "choices": [
+      "事前教育",
+      "事後検証",
+      "人事異動",
+      "給与査定",
+      "予算編成"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P13・P19～20",
+    "reference_topic": "メディカルコントロール体制",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 444,
+    "level": "標準",
+    "category": "模試レベル・法令",
+    "question": "守秘義務違反となる行為を2つ選べ。",
+    "choices": [
+      "SNS投稿",
+      "無断情報漏えい",
+      "活動記録作成",
+      "病院引継ぎ",
+      "活動報告"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 445,
+    "level": "標準",
+    "category": "模試レベル・感染症",
+    "question": "敗血症を示唆する所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "意識障害",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 446,
+    "level": "難問",
+    "category": "症例問題・循環器救急",
+    "question": "胸痛患者。胸背部へ移動する痛み、血圧左右差を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "急性心筋梗塞",
+      "肺炎",
+      "胃潰瘍",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 447,
+    "level": "難問",
+    "category": "症例問題・神経救急",
+    "question": "意識障害患者。右片麻痺を認めるが血糖値は25mg/dLであった。まず優先して考えるべき病態はどれか。",
+    "choices": [
+      "低血糖",
+      "脳腫瘍",
+      "髄膜炎",
+      "肺炎",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 448,
+    "level": "難問",
+    "category": "症例問題・CPA",
+    "question": "PEA患者においてH's and T'sから優先して検索すべきものを2つ選べ。",
+    "choices": [
+      "低酸素",
+      "緊張性気胸",
+      "白内障",
+      "中耳炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 449,
+    "level": "難問",
+    "category": "症例問題・外傷",
+    "question": "交通事故患者。頸静脈怒張、血圧低下、呼吸音減弱を認める。最も優先すべき病態はどれか。",
+    "choices": [
+      "緊張性気胸",
+      "胃炎",
+      "肺炎",
+      "尿路感染症",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 450,
+    "level": "難問",
+    "category": "症例問題・総合判断",
+    "question": "胸痛、冷汗、ST上昇を認める患者で最も考えられる疾患はどれか。",
+    "choices": [
+      "急性心筋梗塞",
+      "急性大動脈解離",
+      "肺炎",
+      "胃潰瘍",
+      "胆石症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 451,
+    "level": "基礎",
+    "category": "模試・循環器救急",
+    "question": "急性冠症候群で最も特徴的な症状はどれか。",
+    "choices": [
+      "胸部圧迫感",
+      "耳漏",
+      "血尿",
+      "黄疸",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 452,
+    "level": "基礎",
+    "category": "模試・解離",
+    "question": "急性大動脈解離で特徴的な痛みはどれか。",
+    "choices": [
+      "突然発症する激痛",
+      "鈍い慢性痛",
+      "食後痛",
+      "排尿時痛",
+      "関節痛"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～111",
+    "reference_topic": "胸痛・腰痛・背部痛",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 453,
+    "level": "基礎",
+    "category": "模試・神経救急",
+    "question": "脳卒中を疑う際に用いられる評価法はどれか。",
+    "choices": [
+      "FAST",
+      "APGAR",
+      "RTS",
+      "ISS",
+      "BMI"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 454,
+    "level": "基礎",
+    "category": "模試・CPA",
+    "question": "VFに対する第一選択の処置はどれか。",
+    "choices": [
+      "除細動",
+      "採血",
+      "輸液",
+      "CT",
+      "尿検査"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 455,
+    "level": "基礎",
+    "category": "模試・ショック",
+    "question": "ショック指数はどの計算式で求めるか。",
+    "choices": [
+      "心拍数÷収縮期血圧",
+      "収縮期血圧÷心拍数",
+      "呼吸数÷血圧",
+      "血圧÷呼吸数",
+      "心拍数÷年齢"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P91～94",
+    "reference_topic": "ショックの評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 456,
+    "level": "基礎",
+    "category": "模試・呼吸器救急",
+    "question": "肺塞栓症で特徴的な症状はどれか。",
+    "choices": [
+      "突然の呼吸困難",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 457,
+    "level": "基礎",
+    "category": "模試・感染症",
+    "question": "敗血症性ショックで認めることがある症状はどれか。",
+    "choices": [
+      "意識障害",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "結膜炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 458,
+    "level": "基礎",
+    "category": "模試・外傷",
+    "question": "外傷患者評価の基本手順はどれか。",
+    "choices": [
+      "ABCDE",
+      "OPQRST",
+      "SAMPLE",
+      "FAST",
+      "JCS"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P94～96",
+    "reference_topic": "意識障害の観察・評価",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 459,
+    "level": "基礎",
+    "category": "模試・MCI",
+    "question": "START法で最初に確認するものはどれか。",
+    "choices": [
+      "歩行の可否",
+      "血糖",
+      "体温",
+      "血圧",
+      "身長"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 460,
+    "level": "基礎",
+    "category": "模試・法令",
+    "question": "救急救命士の業務の根拠法はどれか。",
+    "choices": [
+      "救急救命士法",
+      "医師法",
+      "民法",
+      "刑法",
+      "薬機法"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 461,
+    "level": "標準",
+    "category": "模試・循環器救急",
+    "question": "急性冠症候群を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸痛",
+      "冷汗",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 462,
+    "level": "標準",
+    "category": "模試・解離",
+    "question": "急性大動脈解離を示唆する所見を2つ選べ。",
+    "choices": [
+      "胸背部痛",
+      "血圧左右差",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 463,
+    "level": "標準",
+    "category": "模試・神経救急",
+    "question": "脳卒中を示唆する所見を2つ選べ。",
+    "choices": [
+      "片麻痺",
+      "構音障害",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 464,
+    "level": "標準",
+    "category": "模試・CPA",
+    "question": "除細動適応となるリズムを2つ選べ。",
+    "choices": [
+      "心室細動",
+      "無脈性心室頻拍",
+      "PEA",
+      "心静止",
+      "洞性徐脈"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P87～89・P191～194",
+    "reference_topic": "心肺停止／AED・BLS",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 465,
+    "level": "標準",
+    "category": "模試・ショック",
+    "question": "ショックを示唆する所見を2つ選べ。",
+    "choices": [
+      "頻脈",
+      "冷汗",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 466,
+    "level": "標準",
+    "category": "模試・呼吸器救急",
+    "question": "緊張性気胸を示唆する所見を2つ選べ。",
+    "choices": [
+      "頸静脈怒張",
+      "呼吸音減弱",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 467,
+    "level": "標準",
+    "category": "模試・感染症",
+    "question": "敗血症を示唆する所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "意識障害",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 468,
+    "level": "標準",
+    "category": "模試・外傷",
+    "question": "生命危機病態を示唆する所見を2つ選べ。",
+    "choices": [
+      "気道閉塞",
+      "緊張性気胸",
+      "黄疸",
+      "血尿",
+      "耳漏"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 469,
+    "level": "標準",
+    "category": "模試・MCI",
+    "question": "多数傷病者事故対応で重要なものを2つ選べ。",
+    "choices": [
+      "トリアージ",
+      "指揮命令系統確立",
+      "MRI",
+      "採血",
+      "保険確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 470,
+    "level": "標準",
+    "category": "模試・法令",
+    "question": "メディカルコントロールに含まれるものを2つ選べ。",
+    "choices": [
+      "事前教育",
+      "事後検証",
+      "人事評価",
+      "給与査定",
+      "予算編成"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 471,
+    "level": "難問",
+    "category": "症例問題・総合鑑別",
+    "question": "胸痛患者。突然発症、背部へ移動する激痛、血圧左右差を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "急性心筋梗塞",
+      "気胸",
+      "胃潰瘍",
+      "肺炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 472,
+    "level": "難問",
+    "category": "症例問題・総合鑑別",
+    "question": "意識障害患者。片麻痺を認めるが血糖値は22mg/dLであった。最優先で考えるべき病態はどれか。",
+    "choices": [
+      "低血糖",
+      "脳出血",
+      "脳梗塞",
+      "髄膜炎",
+      "肺炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P81・P97～99",
+    "reference_topic": "脳卒中を疑う観察・麻痺",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 473,
+    "level": "難問",
+    "category": "症例問題・CPA",
+    "question": "PEA患者において可逆的原因として検索すべきものを2つ選べ。",
+    "choices": [
+      "低酸素",
+      "心タンポナーデ",
+      "白内障",
+      "胃炎",
+      "副鼻腔炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 474,
+    "level": "難問",
+    "category": "症例問題・MCI",
+    "question": "バス横転事故。傷病者25名。最初に行うべきものとして最も適切なのはどれか。",
+    "choices": [
+      "現場安全確認と指揮体制確立",
+      "全員の血圧測定",
+      "採血",
+      "CT撮影",
+      "病院搬送のみ"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P221～229",
+    "reference_topic": "災害と多数傷病者対応",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 475,
+    "level": "難問",
+    "category": "症例問題・模試総合",
+    "question": "65歳男性。突然の胸痛、冷汗、12誘導心電図で広範囲ST上昇を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "ST上昇型心筋梗塞（STEMI）",
+      "急性大動脈解離",
+      "肺塞栓症",
+      "気胸",
+      "肺炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 476,
+    "level": "基礎",
+    "category": "難問・CPA",
+    "question": "心タンポナーデで特徴的な所見はどれか。",
+    "choices": [
+      "頸静脈怒張",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 477,
+    "level": "基礎",
+    "category": "難問・循環器救急",
+    "question": "肺塞栓症でみられることがある症状はどれか。",
+    "choices": [
+      "胸痛",
+      "耳漏",
+      "黄疸",
+      "血尿",
+      "視力障害"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 478,
+    "level": "基礎",
+    "category": "難問・神経救急",
+    "question": "くも膜下出血で特徴的な頭痛はどれか。",
+    "choices": [
+      "突然発症する激しい頭痛",
+      "数週間持続する鈍痛",
+      "食後頭痛",
+      "姿勢性頭痛のみ",
+      "運動時のみの頭痛"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P99～101",
+    "reference_topic": "頭痛・くも膜下出血を疑う症状",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 479,
+    "level": "基礎",
+    "category": "難問・ROSC後管理",
+    "question": "ROSC後管理で目標とするものはどれか。",
+    "choices": [
+      "二次脳損傷予防",
+      "体重増加",
+      "血糖上昇",
+      "身長測定",
+      "聴力改善"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 480,
+    "level": "基礎",
+    "category": "難問・MCI",
+    "question": "CSCATTTの「T」が示すものはどれか。",
+    "choices": [
+      "Treatment",
+      "Transfer",
+      "Trauma",
+      "Triage",
+      "Team"
+    ],
+    "answer": [
+      4
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 481,
+    "level": "基礎",
+    "category": "難問・法令",
+    "question": "救急救命士が特定行為を実施する際の根拠となるものはどれか。",
+    "choices": [
+      "救急救命士法",
+      "民法",
+      "商法",
+      "刑法",
+      "建築基準法"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 482,
+    "level": "基礎",
+    "category": "難問・外傷",
+    "question": "フレイルチェストで認める特徴的所見はどれか。",
+    "choices": [
+      "奇異呼吸",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "下血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 483,
+    "level": "基礎",
+    "category": "難問・中毒",
+    "question": "一酸化炭素中毒で障害されるものはどれか。",
+    "choices": [
+      "酸素運搬能",
+      "腎機能",
+      "肝機能",
+      "消化機能",
+      "骨代謝"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P139",
+    "reference_topic": "一酸化炭素中毒",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 484,
+    "level": "基礎",
+    "category": "難問・感染症",
+    "question": "髄膜炎で特徴的な身体所見はどれか。",
+    "choices": [
+      "項部硬直",
+      "黄疸",
+      "血尿",
+      "耳漏",
+      "鼻出血"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 485,
+    "level": "基礎",
+    "category": "難問・搬送判断",
+    "question": "脳卒中疑い患者で特に重要な情報はどれか。",
+    "choices": [
+      "最終健常確認時刻",
+      "血液型",
+      "身長",
+      "利き手",
+      "学歴"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～86",
+    "reference_topic": "観察と緊急度・重症度判断",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 486,
+    "level": "標準",
+    "category": "難問・CPA",
+    "question": "PEAの可逆的原因として適切なものを2つ選べ。",
+    "choices": [
+      "低酸素",
+      "心タンポナーデ",
+      "白内障",
+      "胃炎",
+      "外耳炎"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 487,
+    "level": "標準",
+    "category": "難問・循環器救急",
+    "question": "急性大動脈解離を示唆する所見を2つ選べ。",
+    "choices": [
+      "移動痛",
+      "血圧左右差",
+      "耳漏",
+      "黄疸",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 488,
+    "level": "標準",
+    "category": "難問・循環器救急",
+    "question": "肺塞栓症を示唆する所見を2つ選べ。",
+    "choices": [
+      "突然の呼吸困難",
+      "胸痛",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 489,
+    "level": "標準",
+    "category": "難問・神経救急",
+    "question": "くも膜下出血を示唆する所見を2つ選べ。",
+    "choices": [
+      "突然の激しい頭痛",
+      "嘔吐",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 490,
+    "level": "標準",
+    "category": "難問・ROSC後管理",
+    "question": "ROSC後管理で重要な項目を2つ選べ。",
+    "choices": [
+      "酸素化",
+      "血圧管理",
+      "身長測定",
+      "視力測定",
+      "聴力測定"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P89",
+    "reference_topic": "心拍再開",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 491,
+    "level": "標準",
+    "category": "難問・MCI",
+    "question": "多数傷病者事故で重要な要素を2つ選べ。",
+    "choices": [
+      "トリアージ",
+      "指揮命令系統",
+      "MRI",
+      "採血",
+      "保険確認"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 492,
+    "level": "標準",
+    "category": "難問・法令",
+    "question": "メディカルコントロールに含まれるものを2つ選べ。",
+    "choices": [
+      "事前教育",
+      "事後検証",
+      "人事評価",
+      "給与査定",
+      "予算管理"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P3～6・P23～25",
+    "reference_topic": "救急救命士制度・関連法規",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 493,
+    "level": "標準",
+    "category": "難問・外傷",
+    "question": "胸部外傷で生命危機病態となるものを2つ選べ。",
+    "choices": [
+      "緊張性気胸",
+      "心タンポナーデ",
+      "肋骨骨折単独",
+      "鎖骨骨折",
+      "手関節骨折"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 494,
+    "level": "標準",
+    "category": "難問・中毒",
+    "question": "有機リン中毒で認める所見を2つ選べ。",
+    "choices": [
+      "縮瞳",
+      "流涎",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 495,
+    "level": "標準",
+    "category": "難問・感染症",
+    "question": "敗血症を示唆する所見を2つ選べ。",
+    "choices": [
+      "発熱",
+      "血圧低下",
+      "黄疸",
+      "耳漏",
+      "血尿"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 496,
+    "level": "難問",
+    "category": "総合症例・難問",
+    "question": "65歳男性。突然の胸背部痛、右上肢180/90mmHg、左上肢120/70mmHg。最も疑うべき疾患はどれか。",
+    "choices": [
+      "急性大動脈解離",
+      "急性心筋梗塞",
+      "肺炎",
+      "胃潰瘍",
+      "肺塞栓症"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P103～107",
+    "reference_topic": "胸痛・動悸",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 497,
+    "level": "難問",
+    "category": "総合症例・難問",
+    "question": "58歳男性。胸痛、冷汗、12誘導心電図でⅡ・Ⅲ・aVF誘導にST上昇を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "下壁STEMI",
+      "急性大動脈解離",
+      "肺塞栓症",
+      "気胸",
+      "心膜炎"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 498,
+    "level": "難問",
+    "category": "総合症例・難問",
+    "question": "CPA患者。PEAを認め、頸静脈怒張と心音減弱を認める。最も疑うべき可逆的原因はどれか。",
+    "choices": [
+      "心タンポナーデ",
+      "低血糖",
+      "低体温",
+      "高カリウム血症",
+      "低酸素"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P126～129",
+    "reference_topic": "胸部外傷",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 499,
+    "level": "難問",
+    "category": "総合症例・難問",
+    "question": "多数傷病者事故。傷病者30名、救急車5台、赤タグ10名。現場指揮者として最優先すべきものはどれか。",
+    "choices": [
+      "指揮統制と医療資源配分",
+      "詳細な病歴聴取",
+      "全員の血圧測定",
+      "採血",
+      "事故原因調査"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P223～224",
+    "reference_topic": "多数傷病者対応：トリアージ",
+    "reference_accuracy": "chapter_range"
+  },
+  {
+    "id": 500,
+    "level": "難問",
+    "category": "総合症例・難問",
+    "question": "68歳男性。突然の胸痛と呼吸困難。SpO₂88%、頻脈、右下肢腫脹を認める。最も疑うべき疾患はどれか。",
+    "choices": [
+      "肺塞栓症",
+      "急性心筋梗塞",
+      "急性大動脈解離",
+      "肺炎",
+      "気胸"
+    ],
+    "answer": [
+      1
+    ],
+    "source": "救急隊員標準テキスト（改訂第5版）",
+    "page": "P73～80",
+    "reference_topic": "観察と生理学的評価",
+    "reference_accuracy": "chapter_range"
+  }
+]
