@@ -63,6 +63,7 @@
       <button class="modeBtn" onclick="startPractice()"><b>練習モード</b><span class="muted">ランダムに何問でもループ</span></button>
       <button class="modeBtn" onclick="startExam()"><b>50問モード</b><span class="muted">実力確認用。50問で終了</span></button>
       <button class="modeBtn" onclick="startMistakes()"><b>間違い復習</b><span class="muted">過去に間違えた問題から出題</span></button>
+      <button class="modeBtn" onclick="startBookmarks()"><b>ブックマーク復習</b><span class="muted">⭐ 後で復習に登録した問題</span></button>
     </div>
     <div style="height:10px"></div>
     <label class="muted">分野フィルター</label>
@@ -113,20 +114,39 @@ let QUESTIONS=[];
 let mode='practice';
 let queue=[];
 let current=null;
+let displayedAnswer=[];
+let lastQuestionId=null;
 let answered=false;
 let examCorrect=0;
 let examTotal=0;
 let examIndex=0;
-const LS_KEY='kyukyu_learning_v1';
+const LS_KEY='kyukyu_learning_v2';
+
+function defaultState(){return {correct:{},wrong:{},bookmarks:{},history:{}}}
 function loadState(){
-  try{return JSON.parse(localStorage.getItem(LS_KEY))||{correct:{},wrong:{},bookmarks:{}}}catch(e){return {correct:{},wrong:{},bookmarks:{}}}
+  try{
+    const s=JSON.parse(localStorage.getItem(LS_KEY))||defaultState();
+    return {...defaultState(),...s};
+  }catch(e){return defaultState()}
 }
 function saveState(s){localStorage.setItem(LS_KEY,JSON.stringify(s))}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function normAnswer(arr){return [...arr].map(Number).sort((a,b)=>a-b).join(',')}
+function getCategory(q){return q.category || q.chapter || '未分類'}
+function getLevel(q){return q.level || q.difficulty || '未分類'}
+function getQuestionType(q){return q.type || ''}
+function getQuestionId(q){return Number(q.id)}
+function getAnswerArray(q){return (q.answer||[]).map(Number)}
+function getSourceText(q){
+  if(!q.source || q.source==='未設定') return '未設定';
+  if(typeof q.source === 'string') return `${q.source} ${q.page||''}`.trim();
+  const page=q.source.page||q.page||'';
+  const title=q.source.title||'';
+  return `${page}${title?`（${title}）`:''}` || '未設定';
+}
 function filterQuestions(){
   const cat=document.getElementById('categorySelect').value;
-  return QUESTIONS.filter(q=>cat==='all'||q.category===cat);
+  return QUESTIONS.filter(q=>cat==='all'||getCategory(q)===cat);
 }
 async function init(){
   try{
@@ -136,7 +156,7 @@ async function init(){
     alert('questions.jsonを読み込めませんでした。GitHub Pages等のWeb公開環境で開いてください。');
     return;
   }
-  const cats=[...new Set(QUESTIONS.map(q=>q.category).filter(Boolean))].sort();
+  const cats=[...new Set(QUESTIONS.map(q=>getCategory(q)).filter(Boolean))].sort();
   const sel=document.getElementById('categorySelect');
   cats.forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o)});
   renderHomeStats();
@@ -144,9 +164,10 @@ async function init(){
 function renderHomeStats(){
   const s=loadState();
   const list=filterQuestions();
+  const ids=new Set(list.map(q=>String(getQuestionId(q))));
   document.getElementById('totalCount').textContent=list.length;
-  document.getElementById('correctCount').textContent=Object.keys(s.correct||{}).length;
-  document.getElementById('wrongCount').textContent=Object.keys(s.wrong||{}).length;
+  document.getElementById('correctCount').textContent=Object.keys(s.correct||{}).filter(id=>ids.has(id)).length;
+  document.getElementById('wrongCount').textContent=Object.keys(s.wrong||{}).filter(id=>ids.has(id)).length;
 }
 function goHome(){
   document.getElementById('home').classList.remove('hidden');
@@ -172,8 +193,16 @@ function startMistakes(){
   mode='mistakes'; examCorrect=0; examTotal=0; examIndex=0;
   const s=loadState();
   const ids=new Set(Object.keys(s.wrong||{}).map(Number));
-  queue=shuffle(filterQuestions().filter(q=>ids.has(q.id)));
+  queue=shuffle(filterQuestions().filter(q=>ids.has(getQuestionId(q))));
   if(!queue.length)return alert('間違えた問題がまだありません。');
+  showQuiz(); nextQuestion();
+}
+function startBookmarks(){
+  mode='bookmarks'; examCorrect=0; examTotal=0; examIndex=0;
+  const s=loadState();
+  const ids=new Set(Object.keys(s.bookmarks||{}).map(Number));
+  queue=shuffle(filterQuestions().filter(q=>ids.has(getQuestionId(q))));
+  if(!queue.length)return alert('ブックマークした問題がまだありません。');
   showQuiz(); nextQuestion();
 }
 function showQuiz(){
@@ -184,7 +213,10 @@ function showQuiz(){
 function nextQuestion(){
   if(mode==='exam' && examIndex>=examTotal){return showSummary()}
   if(queue.length===0){queue=shuffle([...filterQuestions()]); if(!queue.length)return goHome();}
-  current=queue.shift(); answered=false;
+  current=queue.shift();
+  if(queue.length>0 && getQuestionId(current)===lastQuestionId){queue.push(current); current=queue.shift();}
+  lastQuestionId=getQuestionId(current);
+  answered=false;
   if(mode==='exam')examIndex++;
   renderQuestion();
 }
@@ -195,17 +227,24 @@ function renderQuestion(){
   document.getElementById('nextBtn').classList.add('hidden');
   document.getElementById('bookmarkBtn').classList.add('hidden');
   document.getElementById('answerBtn').classList.remove('hidden');
-  const modeName=mode==='practice'?'練習モード':mode==='exam'?'50問モード':'間違い復習モード';
+  const modeName=mode==='practice'?'練習モード':mode==='exam'?'50問モード':mode==='mistakes'?'間違い復習モード':'ブックマーク復習モード';
   document.getElementById('modeInfo').textContent=mode==='exam'?`${modeName}：${examIndex}/${examTotal}`:modeName;
   document.getElementById('progress').style.width=mode==='exam'?`${(examIndex/examTotal)*100}%`:'0%';
-  document.getElementById('qMeta').textContent=`問題 ${current.id}`;
-  document.getElementById('badges').innerHTML=`<span class="pill">${current.level||'未分類'}</span><span class="pill">${current.category||'未分類'}</span><span class="pill">${current.answer.length}個選択</span>`;
+  document.getElementById('qMeta').textContent=`問題 ${getQuestionId(current)}`;
+  const s=loadState();
+  const hist=s.history?.[getQuestionId(current)]||{try:0,ok:0};
+  const rate=hist.try?` / 過去${hist.try}回中${hist.ok}回正解`:' / 初回';
+  const correctCount=getAnswerArray(current).length;
+  document.getElementById('badges').innerHTML=`<span class="pill">${getLevel(current)}</span><span class="pill">${getCategory(current)}</span><span class="pill">${correctCount}個選択</span><span class="pill">${getQuestionType(current)||'形式未設定'}${rate}</span>`;
   document.getElementById('questionText').textContent=current.question;
+  const originalAnswer=getAnswerArray(current);
+  const shuffledChoices=shuffle(current.choices.map((text,idx)=>({text,originalNo:idx+1})));
+  displayedAnswer=shuffledChoices.map((item,displayIdx)=>originalAnswer.includes(item.originalNo)?displayIdx+1:null).filter(v=>v!==null);
   const box=document.getElementById('choicesBox'); box.innerHTML='';
-  current.choices.forEach((c,i)=>{
+  shuffledChoices.forEach((item,i)=>{
     const n=i+1;
     const label=document.createElement('label'); label.className='choice';
-    label.innerHTML=`<input type="${current.answer.length>1?'checkbox':'radio'}" name="choice" value="${n}"><span>${['①','②','③','④','⑤'][i]} ${c}</span>`;
+    label.innerHTML=`<input type="${displayedAnswer.length>1?'checkbox':'radio'}" name="choice" value="${n}"><span>${['①','②','③','④','⑤'][i]} ${item.text}</span>`;
     label.onclick=()=>setTimeout(()=>label.classList.toggle('selected',label.querySelector('input').checked),0);
     box.appendChild(label);
   });
@@ -214,24 +253,27 @@ function checkAnswer(){
   if(answered)return;
   const selected=[...document.querySelectorAll('input[name=choice]:checked')].map(e=>Number(e.value));
   if(selected.length===0)return alert('選択肢を選んでください。');
-  const ok=normAnswer(selected)===normAnswer(current.answer);
+  const ok=normAnswer(selected)===normAnswer(displayedAnswer);
   answered=true;
+  const qid=getQuestionId(current);
   const s=loadState();
-  if(ok){s.correct[current.id]=Date.now(); delete s.wrong[current.id]; if(mode==='exam')examCorrect++;}
-  else{s.wrong[current.id]=Date.now();}
+  if(!s.history[qid])s.history[qid]={try:0,ok:0};
+  s.history[qid].try++;
+  if(ok)s.history[qid].ok++;
+  if(ok){s.correct[qid]=Date.now(); delete s.wrong[qid]; if(mode==='exam')examCorrect++;}
+  else{s.wrong[qid]=Date.now();}
   saveState(s);
   document.querySelectorAll('.choice').forEach((el,idx)=>{
     const n=idx+1;
-    if(current.answer.includes(n))el.classList.add('correct');
+    if(displayedAnswer.includes(n))el.classList.add('correct');
     else if(selected.includes(n))el.classList.add('wrong');
   });
   const rb=document.getElementById('resultBox');
   rb.className='result '+(ok?'ok':'ng');
   rb.textContent=ok?'正解！':'不正解';
-  const ans=current.answer.map(n=>['①','②','③','④','⑤'][n-1]).join('・');
-  const src=(current.source&&current.source!=='未設定')?`${current.source} ${current.page||''}`:'未設定';
+  const ans=displayedAnswer.map(n=>['①','②','③','④','⑤'][n-1]).join('・');
   const sb=document.getElementById('sourceBox');
-  sb.innerHTML=`<b>正答：</b>${ans}<br><b>出典：</b>${src}`;
+  sb.innerHTML=`<b>正答：</b>${ans}<br><b>出典：</b>${getSourceText(current)}`;
   sb.style.display='block';
   document.getElementById('answerBtn').classList.add('hidden');
   document.getElementById('nextBtn').classList.remove('hidden');
@@ -239,9 +281,10 @@ function checkAnswer(){
   renderHomeStats();
 }
 function toggleBookmark(){
+  const qid=getQuestionId(current);
   const s=loadState();
-  if(s.bookmarks[current.id]){delete s.bookmarks[current.id]; alert('ブックマークを解除しました');}
-  else{s.bookmarks[current.id]=Date.now(); alert('ブックマークしました');}
+  if(s.bookmarks[qid]){delete s.bookmarks[qid]; alert('ブックマークを解除しました');}
+  else{s.bookmarks[qid]=Date.now(); alert('ブックマークしました');}
   saveState(s);
 }
 function showSummary(){
@@ -252,7 +295,10 @@ function showSummary(){
   document.getElementById('sumRate').textContent=Math.round((examCorrect/examTotal)*100)+'%';
 }
 function resetToday(){
-  if(confirm('正解・間違い・ブックマーク履歴をすべて削除しますか？')){localStorage.removeItem(LS_KEY);renderHomeStats();}
+  if(confirm('正解・間違い・ブックマーク・正答率履歴をすべて削除しますか？')){
+    localStorage.removeItem(LS_KEY);
+    renderHomeStats();
+  }
 }
 init();
 </script>
